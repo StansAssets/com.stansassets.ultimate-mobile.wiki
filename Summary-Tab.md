@@ -4,5 +4,4 @@ The summary tab provides useful summary information, for example, about septic p
 
 The summary tab will look similar to the screenshot below.
 
-![](https://d19oqafiwfkr0c.cloudfront.net/content-image/original-4f2ded5d-5beebdd2d189b.jpg){width="702" height="880"}
- 
+![original-4f2ded5d-5beebdd2d189b](https://user-images.githubusercontent.com/12031497/77716374-b949bc80-6fe6-11ea-8bbf-55b9f0b7f1d1.jpg)
