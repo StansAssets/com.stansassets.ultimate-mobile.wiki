@@ -32,58 +32,57 @@ Let's say you want to check if a certain app is installed on the device. You ca
 But as you see, there are not possibilities to provide a cross-platform API that will allow you to make the same flow for both platforms.
 
 Here is another example for you. The [In App Purchases](https://unionassets.com/ultimate-mobile-pro/manual#in-app-purchases). We managed to design flow that will work for both platforms. But there is no way to wrap validation flow in a cross-platform API. This is the exact case when you need to use a combination of cross-platform and system native API. Check out the example.
+`    using SA.iOS.StoreKit;`
+    `using SA.CrossPlatform.InApp;`
+    `using SA.Android.Vending.Billing;`
+    `...`
 
-    using SA.iOS.StoreKit;
-    using SA.CrossPlatform.InApp;
-    using SA.Android.Vending.Billing;
-    ...
 
+    `public void OnTransactionUpdated(UM_iTransaction transaction) {`
 
-    public void OnTransactionUpdated(UM_iTransaction transaction) {
-
-        //Transactions have been updated.
-        //Let's act accordinaly
-        switch (transaction.State) {
-            case UM_TransactionState.Purchased:
-            case UM_TransactionState.Restored:
+        `//Transactions have been updated.`
+        `//Let's act accordinaly`
+        `switch (transaction.State) {`
+            `case UM_TransactionState.Purchased:`
+            `case UM_TransactionState.Restored:`
                
-                //Before we will provide conetent to the user we might want 
-                //to make sure that purchase is valid, using server-side validation
+                `//Before we will provide conetent to the user we might want `
+                `//to make sure that purchase is valid, using server-side validation`
 
-                //let's see check the curreent platfrom
-                switch(Application.platform) {
-                    case RuntimePlatform.Android:
-                        //On android all the info we need is inside the orinial android transaction
-                        //So let's get one.
-                        string productId = transaction.ProductId;
-                        AN_Inventory inventory = AN_Billing.Inventory;
-                        AN_Purchase an_purchase = inventory.GetPurchaseByProductId(productId);
+                `//let's see check the curreent platfrom`
+                `switch(Application.platform) {`
+                    `case RuntimePlatform.Android:`
+                        `//On android all the info we need is inside the orinial android transaction`
+                        `//So let's get one.`
+                        `string productId = transaction.ProductId;`
+                        `AN_Inventory inventory = AN_Billing.Inventory;`
+                        `AN_Purchase an_purchase = inventory.GetPurchaseByProductId(productId);`
 
-                        //Now you have acsses to the all data from the originla goole transaction object
-                        //That you can send to yout server side and validate the purchase.
-                        Debug.Log(an_purchase.OriginalJson);
+                        `//Now you have acsses to the all data from the originla goole transaction object`
+                        `//That you can send to yout server side and validate the purchase.`
+                        `Debug.Log(an_purchase.OriginalJson);`
          
-                        break;
-                    case RuntimePlatform.IPhonePlayer:
-                        //For iOS we need to validate the AppStoreReceipt. 
-                        //So we need to get it using iOS Native
-                        var receipt = ISN_SKPaymentQueue.AppStoreReceipt;
+                        `break;`
+                    `case RuntimePlatform.IPhonePlayer:`
+                        `//For iOS we need to validate the AppStoreReceipt. `
+                        `//So we need to get it using iOS Native`
+                        `var receipt = ISN_SKPaymentQueue.AppStoreReceipt;`
 
-                        //You can now send receipt to your server side
-                        Debug.Log("Receipt loaded, byte array length: " + receipt.Data.Length);
-                        Debug.Log("Receipt As Base64 String" + receipt.AsBase64String);
+                        `//You can now send receipt to your server side`
+                        `Debug.Log("Receipt loaded, byte array length: " + receipt.Data.Length);`
+                        `Debug.Log("Receipt As Base64 String" + receipt.AsBase64String);`
 
-                        break;
-                    default:
-                        //We do not support other platfrom's yet, so no point to validate
-                        break;
-                }
+                        `break;`
+                    `default:`
+                        `//We do not support other platfrom's yet, so no point to validate`
+                        `break;`
+                `}`
 
-            ...
-            //We not interested in other cases for this example
+            `...`
+            `//We not interested in other cases for this example`
 
-        }
-    }
+        `}`
+    `}`
 
 Pro-line principles
 -------------------
