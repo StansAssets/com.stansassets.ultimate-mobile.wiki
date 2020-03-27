@@ -3,4 +3,4 @@
 * 3rd-Party Tab
 * Plugin Editor UI
 Foundation
-* [Application] (https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Application)
+* [Application](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Application)
