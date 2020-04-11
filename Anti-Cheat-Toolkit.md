@@ -13,6 +13,6 @@ And activate Anti-Cheat Toolkit Support under the Third-Party Plug-Ins Params ta
 
 You can get **Anti-Cheat Toolkit** from the:
 
-*   [Asset Store](/redirect?url=https%3A%2F%2Fwww.assetstore.unity3d.com%2Fen%2F%23%21%2Fcontent%2F10395)
+*   [Asset Store](https://assetstore.unity.com/packages/tools/utilities/anti-cheat-toolkit-v1-10395)
 *   [Union Assets](https://unionassets.com/anti-cheat-toolkit)
-*   [Publisher Web Site](/redirect?url=http%3A%2F%2Fblog.codestage.ru%2Funity-plugins%2Fact%2F)
+*   [Publisher Web Site](http://blog.codestage.ru/unity-plugins/act/)
