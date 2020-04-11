@@ -4,6 +4,6 @@ If you switch your project to the **Unity 5+**, make sure you have **Ultimate Mo
 
 Open the plugin Settings and click the **Reinstall** button under the **Actions** menu as showed on the screenshot below.
 
-![](http://d19oqafiwfkr0c.cloudfront.net/content-image/original-6adde72c-5565052c22783.png)
+![Migrating to Unity5](https://user-images.githubusercontent.com/63166821/79040520-c0c9b200-7bf1-11ea-80c6-5f131b78aa0b.png)
 
 If you are building for IOS, Please read [IOS Migration Guide](https://unionassets.com/iosnative/migrating-to-unity5-311) as well.
