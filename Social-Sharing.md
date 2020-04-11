@@ -12,7 +12,7 @@ Plugin contains the Cross-platform native platform sharing API implementation.
 *   You can only prompt user to post messages / images to twitter.
 *   You will not know or be able to respond if the users cancels their post from the native app.
 
-If you are looking for OAuth Twitter or Facebook API, please have a look at [<u>Mobile Social Plugin</u>](/redirect?url=https%3A%2F%2Fwww.assetstore.unity3d.com%2Fen%2F%23%21%2Fcontent%2F15066)
+If you are looking for OAuth Twitter or Facebook API, please have a look at [<u>Mobile Social Plugin</u>](https://assetstore.unity.com/packages/tools/integration/mobile-social-plugin-15066)
 
 #### Posting to Twitter
 ```csharp
