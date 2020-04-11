@@ -4,7 +4,7 @@ If you have **non-consumable** products in your app, you have to implement the R
 
 Please note that Restore Purchases feature will work only on iOS platform. You need to adjust your app UI accordingly. Only iOS platform UI should have that button.
 
-Once restore flow has started, you will get the [OnPurchaseFinished](https://unionassets.com/ultimate-mobile/coding-guidelines-226#start-purchase-and-subscribe-to-a-complete-event) event for every product that was bought earlier by a user.
+Once restore flow has started, you will get the [OnPurchaseFinished](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Coding-Guidelines#start-purchase-and-subscribe-to-a-complete-event) event for every product that was bought earlier by a user.
 
 When restore flow is finished the **OnRestoreFinished** will be fired. The code snippet below shows how to start purchase flow and subscribe to a complete event.
 ```csharp
