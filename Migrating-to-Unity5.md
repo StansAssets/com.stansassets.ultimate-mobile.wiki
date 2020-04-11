@@ -6,4 +6,4 @@ Open the plugin Settings and click the **Reinstall** button under the **Actions*
 
 ![Migrating to Unity5](https://user-images.githubusercontent.com/63166821/79040520-c0c9b200-7bf1-11ea-80c6-5f131b78aa0b.png)
 
-If you are building for IOS, Please read [IOS Migration Guide](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Migrating-to-Unity5) as well.
+If you are building for IOS, Please read [IOS Migration Guide](https://unionassets.com/iosnative/migrating-to-unity5-311) as well.
