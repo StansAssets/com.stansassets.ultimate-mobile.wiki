@@ -4,7 +4,7 @@ The Local Storage module was created to provide our access to the device local d
 
 **Are those files will be available on other user devices?** - No. Files you save locally are only available on the current device.
 
-**Is it better to use Ultimate Mobile local cache API than standard Unity [Player Prefs](https://unionassets.com/redirect?url=https%3A%2F%2Fdocs.unity3d.com%2FScriptReference%2FPlayerPrefs.html)?** - It's a bit different, both systems are served the same purpose. But Player Prefs it's like a big Dictionary file. And all of your records are stored in the same file. With Ultimate Mobile local cache API each key is a different file. This means that Player Prefs suits better for saving small Key / Value records. But if you save big data files or images locally, you should do that with this API.
+**Is it better to use Ultimate Mobile local cache API than standard Unity [Player Prefs](https://docs.unity3d.com/ScriptReference/PlayerPrefs.html)?** - It's a bit different, both systems are served the same purpose. But Player Prefs it's like a big Dictionary file. And all of your records are stored in the same file. With Ultimate Mobile local cache API each key is a different file. This means that Player Prefs suits better for saving small Key / Value records. But if you save big data files or images locally, you should do that with this API.
 
 #### Save data
 
