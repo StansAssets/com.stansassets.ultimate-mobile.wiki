@@ -12,9 +12,9 @@ The initialization on Android is always successful, as Android billing API is us
 
 There are no **consumable** or **non-consumable** product types. Starting from Android billing API v3 all products are **managed (consumable)** which means that a developer is deciding by himself, to consume a product or not, after the product was purchased, based on product id.
 
-Once a product is purchased, it will be stored in the Android inventory. The same product can't be purchased while we have it in our inventory. So for example, if we need a **consumable** product logic, then we need to remove it from the inventory using a [Consume](https://unionassets.com/ultimate-mobile/coding-guidelines-226#um_inappclient) method right after the product was purchased. After the product is consumed it will be available for purchase again. For a **non-consumable** product just do not use the [Consume](https://unionassets.com/ultimate-mobile/coding-guidelines-226#um_inappclient) method.
+Once a product is purchased, it will be stored in the Android inventory. The same product can't be purchased while we have it in our inventory. So for example, if we need a **consumable** product logic, then we need to remove it from the inventory using a [Consume](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Coding-Guidelines) method right after the product was purchased. After the product is consumed it will be available for purchase again. For a **non-consumable** product just do not use the [Consume](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Coding-Guidelines) method.
 
-So, now you understand that we had to add a **Consume** step to the general [Ultimate Mobile Purchase Flow](https://unionassets.com/ultimate-mobile/coding-guidelines-226#implementing-a-purchase-flow), so that to support Android.
+So, now you understand that we had to add a **Consume** step to the general [Ultimate Mobile Purchase Flow](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Coding-Guidelines#implementing-a-purchase-flow), so that to support Android.
 
 #### Developer Payload
 
