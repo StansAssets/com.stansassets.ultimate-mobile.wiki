@@ -1,7 +1,37 @@
-**About**
-* [Summary Tab](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Summary-Tab)
-* 3rd-Party Tab
-* Plugin Editor UI
+**Getting Started**
 
-**Foundation**
-* [Application](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Application)
+* [About](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/About)
+* [Setup and Update](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Setup-and-Update)
+* [Features and Compatibility](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Features-and-Compatibility)
+
+**In-App Purchases**
+
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
