@@ -71,7 +71,7 @@ Code snippet below shows how to load available matches and invitations.
     	}
     }
 ```
-Match is represented as [UM_TBM_Match](https://unionassets.com/ultimate-mobile/game-services-api-reference-494#um_tbm_match) object. Invitations information contains inside the [UM_TBM_Invite](https://unionassets.com/ultimate-mobile/game-services-api-reference-494#um_tbm_invite) objects.
+Match is represented as [UM_TBM_Match](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/API-Reference-(Game-Services)#um_tbm_match) object. Invitations information contains inside the [UM_TBM_Invite](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/API-Reference-(Game-Services)#um_tbm_invite) objects.
 
 ### Turn-taking
 
