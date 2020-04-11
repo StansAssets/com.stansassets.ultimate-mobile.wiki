@@ -10,7 +10,7 @@ Following code snipped shows how simple you can create a banner view in your app
 ```csharp
     int bannerId = UM_AdManager.CreateAdBanner(TextAnchor.UpperLeft);
 ```
-The banner can be anchored using the [TextAnchor](/redirect?url=http%3A%2F%2Fdocs.unity3d.com%2FScriptReference%2FTextAnchor.html) Unity class.
+The banner can be anchored using the [TextAnchor](http://docs.unity3d.com/ScriptReference/TextAnchor.html) Unity class.
 
 The **bannerId** returned by **CreateAdBanner** method, can be used in order to control created banner instance with the following methods:
 ```csharp
