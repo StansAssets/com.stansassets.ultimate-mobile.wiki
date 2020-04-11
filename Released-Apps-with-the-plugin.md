@@ -98,67 +98,6 @@ Thank you for using the Ultimate Mobile Plugin. We appreciate your feedbacks and
 
 <td style="text-align:center;vertical-align:middle;width:187px;"></td>
 
-</tr>
-
-<tr>
-
-<td style="text-align:center;vertical-align:middle;width:187px;"></td>
-
-<td style="text-align:center;vertical-align:middle;width:187px;"></td>
-
-<td style="text-align:center;vertical-align:middle;width:187px;"></td>
-
-<td style="text-align:center;vertical-align:middle;width:187px;"></td>
-
-</tr>
-
-<tr>
-
-<td style="text-align:center;vertical-align:middle;width:187px;"></td>
-
-<td style="text-align:center;vertical-align:middle;width:187px;"></td>
-
-<td style="text-align:center;vertical-align:middle;width:187px;"></td>
-
-<td style="text-align:center;vertical-align:middle;width:187px;"></td>
-
-</tr>
-
-<tr>
-
-<td style="text-align:center;vertical-align:middle;width:187px;"></td>
-
-<td style="text-align:center;vertical-align:middle;width:187px;"></td>
-
-<td style="text-align:center;vertical-align:middle;width:187px;"></td>
-
-<td style="text-align:center;vertical-align:middle;width:187px;"></td>
-
-</tr>
-
-<tr>
-
-<td style="text-align:center;vertical-align:middle;width:187px;"></td>
-
-<td style="text-align:center;vertical-align:middle;width:187px;"></td>
-
-<td style="text-align:center;vertical-align:middle;width:187px;"></td>
-
-<td style="text-align:center;vertical-align:middle;width:187px;"></td>
-
-</tr>
-
-<tr>
-
-<td style="text-align:center;vertical-align:middle;width:187px;"></td>
-
-<td style="text-align:center;vertical-align:middle;width:187px;"></td>
-
-<td style="text-align:center;vertical-align:middle;width:187px;"></td>
-
-<td style="text-align:center;vertical-align:middle;width:187px;"></td>
-
-</tr>
 
 </tbody>
 
