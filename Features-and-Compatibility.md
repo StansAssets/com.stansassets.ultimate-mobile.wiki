@@ -1,12 +1,12 @@
 The Ultimate mobile is a pretty big product with a lot of features and supported platforms. First of all, you need to understand that Ultimate mobile itself is just a wrapper around products (another Stan's Assets plugin) which it contains inside. With the Ultimate Mobile you're getting the following plugins:
 
-*   Android Native Plugin ( [Get from Asset Store](/redirect?url=https%3A%2F%2Fwww.assetstore.unity3d.com%2Fen%2F%23%21%2Fcontent%2F10825) | [Documentation](https://unionassets.com/android-native-plugin/manual) )
-*   IOS Native ( [Get from Asset Store](/redirect?url=https%3A%2F%2Fwww.assetstore.unity3d.com%2Fen%2F%23%21%2Fcontent%2F7421) | [Documentation](https://unionassets.com/iosnative/manual) )
-*   WP8 Native ( [Get from Asset Store](/redirect?url=https%3A%2F%2Fwww.assetstore.unity3d.com%2Fen%2F%23%21%2Fcontent%2F18539) | [Documentation](https://unionassets.com/wp8-native/manual) )
-*   Amazon Native ( [Get from Asset Store](/redirect?url=https%3A%2F%2Fwww.assetstore.unity3d.com%2Fen%2F%23%21%2Fcontent%2F22345) | [Documentation](https://unionassets.com/amazon-native/manual) )
-*   Google Mobile Ads SDK ( [Get from Asset Store](/redirect?url=https%3A%2F%2Fwww.assetstore.unity3d.com%2Fen%2F%23%21%2Fcontent%2F14835) | [Documentation](https://unionassets.com/google-mobile-ads-sdk/manual) )
-*   Google Analytics SDK ( [Get from Asset Store](/redirect?url=https%3A%2F%2Fwww.assetstore.unity3d.com%2Fen%2F%23%21%2Fcontent%2F16317) | [Documentation](https://unionassets.com/google-analytics-sdk/manual) )
-*   Mobile Native PopUps ( [Get from Asset Store](/redirect?url=https%3A%2F%2Fwww.assetstore.unity3d.com%2Fen%2F%23%21%2Fcontent%2F18479) | [Documentation](https://unionassets.com/mobile-native-popups/manual) )
+*   Android Native Plugin ( [Get from Asset Store](https://assetstore.unity.com/packages/tools/integration/android-native-plugin-10825) | [Documentation](https://unionassets.com/android-native-plugin/manual) )
+*   IOS Native ( [Get from Asset Store](https://assetstore.unity.com/packages/tools/integration/ios-native-7421) | [Documentation](https://unionassets.com/iosnative/manual) )
+*   WP8 Native ( [Get from Asset Store](https://assetstore.unity.com/packages/tools/integration/wp8-native-18539) | [Documentation](https://unionassets.com/wp8-native/manual) )
+*   Amazon Native ( [Get from Asset Store](https://assetstore.unity.com/packages/tools/integration/amazon-native-22345) | [Documentation](https://unionassets.com/amazon-native/manual) )
+*   Google Mobile Ads SDK ( [Get from Asset Store](https://assetstore.unity.com/packages/tools/integration/google-mobile-ads-sdk-14835) | [Documentation](https://unionassets.com/google-mobile-ads-sdk/manual) )
+*   Google Analytics SDK ( [Get from Asset Store](https://assetstore.unity.com/packages/3d/characters/google-analytics-sdk-16317) | [Documentation](https://unionassets.com/google-analytics-sdk/manual) )
+*   Mobile Native PopUps ( [Get from Asset Store](https://assetstore.unity.com/packages/tools/integration/mobile-native-popups-18479) | [Documentation](https://unionassets.com/mobile-native-popups/manual) )
 
 So if you have questions about the dependencies, conflicts and compatibility with other unity plugins, versions, etc., you can read the following articles for [IOS](https://unionassets.com/iosnative/compatibility-and-dependencies-470) and [Android](https://unionassets.com/android-native-plugin/compatibility-154) platforms.
 
