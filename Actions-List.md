@@ -10,73 +10,73 @@ You can simply unzip it to the same folder and Ultimate Mobile actions will appe
 
 #### Billing Actions:
 
-1.  [**UM_Billing Events Listener**](https://unionassets.com/ultimate-mobile/playmaker-277#um_billing-events-listener)
+1.  [**UM_Billing Events Listener**](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Actions-List#um_billing-events-listener)
 
-2.  [**UM_Billing_Init**](https://unionassets.com/ultimate-mobile/playmaker-277#um_billing_init)
+2.  [**UM_Billing_Init**](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Actions-List#um_billing_init)
 
-3.  [**UM_Check Billing Connected State**](https://unionassets.com/ultimate-mobile/playmaker-277#um_check-billing-connected-state)
+3.  [**UM_Check Billing Connected State**](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Actions-List#um_check-billing-connected-state)
 
-4.  [**UM_Get Product Data**](https://unionassets.com/ultimate-mobile/playmaker-277#um_get-product-data)
+4.  [**UM_Get Product Data**](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Actions-List#um_get-product-data)
 
-5.  [**UM_Is Product Purchased**](https://unionassets.com/ultimate-mobile/playmaker-277#um_is-product-purchased)
+5.  [**UM_Is Product Purchased**](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Actions-List#um_is-product-purchased)
 
-6.  [**UM_Purchased Action**](https://unionassets.com/ultimate-mobile/playmaker-277#um_purchased-action)
+6.  [**UM_Purchased Action**](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Actions-List#um_purchased-action)
 
-7.  [**UM_Restore Purchases**](https://unionassets.com/ultimate-mobile/playmaker-277#um_restore-purchases)
+7.  [**UM_Restore Purchases**](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Actions-List#um_restore-purchases)
 
 #### Camera and Gallery Actions:
 
-1.  [**UM_Get Image From Camera**](https://unionassets.com/ultimate-mobile/playmaker-277#um_get-image-from-camera)
+1.  [**UM_Get Image From Camera**](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Actions-List#um_get-image-from-camera)
 
-2.  [**UM_Get Image From Gallery**](https://unionassets.com/ultimate-mobile/playmaker-277#um_get-image-from-gallery)
+2.  [**UM_Get Image From Gallery**](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Actions-List#um_get-image-from-gallery)
 
-3.  [**UM_Save Image To Gallery**](https://unionassets.com/ultimate-mobile/playmaker-277#um_save-image-to-gallery)
+3.  [**UM_Save Image To Gallery**](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Actions-List#um_save-image-to-gallery)
 
-4.  [**UM_Save Screenshot To Gallery**](https://unionassets.com/ultimate-mobile/playmaker-277#um_save-screenshot-to-gallery)
+4.  [**UM_Save Screenshot To Gallery**](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Actions-List#um_save-screenshot-to-gallery)
 
 #### Game Service Actions:
 
-1.  [**UM_Game Service Sign In**](https://unionassets.com/ultimate-mobile/playmaker-277#um_game-service-sign-in)
+1.  [**UM_Game Service Sign In**](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Actions-List#um_game-service-sign-in)
 
-2.  [**UM_Get Achievements Progress**](https://unionassets.com/ultimate-mobile/playmaker-277#um_get-achievements-progress)
+2.  [**UM_Get Achievements Progress**](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Actions-List#um_get-achievements-progress)
 
-3.  [**UM_Get Current Player Score**](https://unionassets.com/ultimate-mobile/playmaker-277#um_get-current-player-score)
+3.  [**UM_Get Current Player Score**](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Actions-List#um_get-current-player-score)
 
-4.  [**UM_Get Player Data**](https://unionassets.com/ultimate-mobile/playmaker-277#um_get-player-data)
+4.  [**UM_Get Player Data**](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Actions-List#um_get-player-data)
 
-5.  [**UM_Increment Achievement**](https://unionassets.com/ultimate-mobile/playmaker-277#um_increment-achievement)
+5.  [**UM_Increment Achievement**](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Actions-List#um_increment-achievement)
 
-6.  [**UM_Reset Achievement**](https://unionassets.com/ultimate-mobile/playmaker-277#um_reset-achievement)
+6.  [**UM_Reset Achievement**](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Actions-List#um_reset-achievement)
 
-7.  [**UM_Show Achievement UI**](https://unionassets.com/ultimate-mobile/playmaker-277#um_show-achievement-ui)
+7.  [**UM_Show Achievement UI**](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Actions-List#um_show-achievement-ui)
 
-8.  [**UM_Show Leader Board UI**](https://unionassets.com/ultimate-mobile/playmaker-277#um_show-leader-board-ui)
+8.  [**UM_Show Leader Board UI**](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Actions-List#um_show-leader-board-ui)
 
-9.  [**UM_Show Leader Boards UI**](https://unionassets.com/ultimate-mobile/playmaker-277#um_show-leader-boards-ui)
+9.  [**UM_Show Leader Boards UI**](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Actions-List#um_show-leader-boards-ui)
 
-10.  [**UM_Submit Score**](https://unionassets.com/ultimate-mobile/playmaker-277#um_submit-score)
+10.  [**UM_Submit Score**](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Actions-List#um_submit-score)
 
-11.  [**UM_Unlock Achievement**](https://unionassets.com/ultimate-mobile/playmaker-277#um_unlock-achievement)
+11.  [**UM_Unlock Achievement**](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Actions-List#um_unlock-achievement)
 
 #### Notifications Actions:
 
-1.  [**UM_Cancel All Local Notifications**](https://unionassets.com/ultimate-mobile/playmaker-277#um_cancel-all-local-notifications)
+1.  [**UM_Cancel All Local Notifications**](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Actions-List#um_cancel-all-local-notifications)
 
-2.  [**UM_Cancel Local Notification**](https://unionassets.com/ultimate-mobile/playmaker-277#um_cancel-local-notification)
+2.  [**UM_Cancel Local Notification**](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Actions-List#um_cancel-local-notification)
 
-3.  [**UM_Retrieve Device Push Id**](https://unionassets.com/ultimate-mobile/playmaker-277#um_retrieve-device-push-id)
+3.  [**UM_Retrieve Device Push Id**](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Actions-List#um_retrieve-device-push-id)
 
-4.  [**UM_Schedule Local Notification**](https://unionassets.com/ultimate-mobile/playmaker-277#um_schedule-local-notification)
+4.  [**UM_Schedule Local Notification**](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Actions-List#um_schedule-local-notification)
 
-5.  [**UM_Show Notification PopUp**](https://unionassets.com/ultimate-mobile/playmaker-277#um_show-notification-popup)
+5.  [**UM_Show Notification PopUp**](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Actions-List#um_show-notification-popup)
 
 #### Social Actions:
 
-1.  [**UM_Facebook Share**](https://unionassets.com/ultimate-mobile/playmaker-277#um_facebook-share)
+1.  [**UM_Facebook Share**](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Actions-List#um_facebook-share)
 
-2.  [**UM_Share Media**](https://unionassets.com/ultimate-mobile/playmaker-277#um_share-media)
+2.  [**UM_Share Media**](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Actions-List#um_share-media)
 
-3.  [**UM_Twitter Share**](https://unionassets.com/ultimate-mobile/playmaker-277#um_twitter-share)
+3.  [**UM_Twitter Share**](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Actions-List#um_twitter-share)
 
 ## _Billing Actions:_
 
