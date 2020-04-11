@@ -19,7 +19,7 @@ Then create this booster product in the UM plugin settings as displayed in the s
 
 As you can see, we created a product with id **booster.** We also specified IOS SKU for this product from iTunes and Android SKU from Google Play Console.
 
-After the product is created inside the plugin settings, you may proceed to the [purchase implementation step](https://unionassets.com/ultimate-mobile/coding-guidelines-226).
+After the product is created inside the plugin settings, you may proceed to the [purchase implementation step](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Coding-Guidelines).
 
 **Note**: Do not forget to set Base64Key for android, if you are going to use purchases on the android platform.
 
