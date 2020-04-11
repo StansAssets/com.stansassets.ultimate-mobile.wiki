@@ -21,6 +21,6 @@ As the bonus package also contains Unified API for:
 
 You do not have to use Unified API. You can always use API of any plugin in the package. More unified API will be available in future releases. Feel free to send feedback or feature request to support our team using [stans.assets@gmail.com](mailto:stans.assets@gmail.com) e-mail support.
 
-**Warning**: The plugin does not contain OAuth Twitter and FB API from <u>[Android Native](https://www.assetstore.unity3d.com/en/#!/content/10825).</u> Only native sharing features are included.
+**Warning**: The plugin does not contain OAuth Twitter and FB API from <u>[Android Native](https://assetstore.unity.com/packages/tools/integration/android-native-plugin-10825).</u> Only native sharing features are included.
 
 Unified API cannot always deliver all power / feature of native API. If you are missing some feature on the specific platform, you can always use the platform API with the unified API together. For example, In-App purchases on IOS platform as [Restore purchases](https://unionassets.com/iosnative/restoring-purchases-21) functionality. Restoring purchases is required only on IOS. Only IOS API has this feature. Thant's why [Restore purchases](https://unionassets.com/iosnative/restoring-purchases-21) is not a part of unified In-App purchases API. You can still use all purchases implementation with the unified API, but when you need to create restore button and add functionality to it, you will be able to use IOS Native In-App purchases API.
