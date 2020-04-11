@@ -6,7 +6,7 @@ In a turn-based multiplayer game, a single shared state is passed between multip
 
 ## Turn-based match basics
 
-A turn-based match is a gaming session with multiple participants who take consecutive turns to update the game data during the match. Matches must be initiated by a [signed-in player](https://unionassets.com/ultimate-mobile/sing-in-251). Your game can use the turn-based multiplayer API to join up to eight players together in a match, including the initiating player and any auto-matched players. Matches take place asynchronously and participants do not need to be simultaneously connected to the Game Services to play.
+A turn-based match is a gaming session with multiple participants who take consecutive turns to update the game data during the match. Matches must be initiated by a [signed-in player](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Sign-in). Your game can use the turn-based multiplayer API to join up to eight players together in a match, including the initiating player and any auto-matched players. Matches take place asynchronously and participants do not need to be simultaneously connected to the Game Services to play.
 
 A turn-based multiplayer match contains these key properties:
 
@@ -22,7 +22,7 @@ You can start match with the random players:
 ```csharp
     TBM.Matchmaker.FindMatch(2, 2);
 ```
-With a pre-defined player. You can retrieve player Id from the [Firends List](https://unionassets.com/ultimate-mobile/friends-493).
+With a pre-defined player. You can retrieve player Id from the [Firends List](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Friends).
 ```csharp
     public void StartMatchWithFriend(string FriendId) {
         TBM.Matchmaker.FindMatch(2, 2, new string[]{FriendId});
@@ -87,7 +87,7 @@ The basic flow for turn-taking is as follows:
     *   The player to take the next turn.
 4.  Repeat steps 2-3 until the match is completed, or until the game ends some other way.
 
-When a local player turns data submitted the **TurnEndedEvent** action will be fired. When one of the participants has finished the turn, **MatchUpdatedEvent** will act, both actions have [UM_TBM_MatchResult](https://unionassets.com/ultimate-mobile/game-services-api-reference-494#um_tbm_matchresult) object inside.
+When a local player turns data submitted the **TurnEndedEvent** action will be fired. When one of the participants has finished the turn, **MatchUpdatedEvent** will act, both actions have [UM_TBM_MatchResult](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/API-Reference-(Game-Services)#um_tbm_matchresult) object inside.
 ```csharp
     TBM.Matchmaker.TurnEndedEvent += HandleActionTurnEnded;
     TBM.Matchmaker.MatchUpdatedEvent += HandleMatchUpdatedEvent;
@@ -144,7 +144,7 @@ Participants can choose to leave at any time during the match, while allowing th
 
 Otherwise, the match is canceled.
 
-In general, when a participant leaves a match, another player cannot join and take that participant’s place. One exception is when a player who joined by auto-match and who has not taken a turn calls**.QuitOutOfTurn** **(...)**. In this case, the match reverts to the [Matching](https://unionassets.com/ultimate-mobile/game-services-api-reference-494#um_tbm_matchstatus) state and another player can take over the place of the participant who left.
+In general, when a participant leaves a match, another player cannot join and take that participant’s place. One exception is when a player who joined by auto-match and who has not taken a turn calls**.QuitOutOfTurn** **(...)**. In this case, the match reverts to the [Matching](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/API-Reference-(Game-Services)#um_tbm_matchstatus) state and another player can take over the place of the participant who left.
 
 To leave a match, your game can call these methods:
 ```csharp
@@ -166,7 +166,7 @@ To dismiss a match, use this method:
 ```
 ### Implementing a rematch
 
-When a match is over, a participant may want to play a rematch with the same set of invited and auto matched opponents. Your game can initiate a rematch by invoking **Rematch(...)** . Your game can only invoke this method when the match state is [Ended](https://unionassets.com/ultimate-mobile/game-services-api-reference-494#um_tbm_matchstatus) and no other participants have requested a rematch. If the call is successful, the Play Game services sends invitation notifications to all rematched opponents.
+When a match is over, a participant may want to play a rematch with the same set of invited and auto matched opponents. Your game can initiate a rematch by invoking **Rematch(...)** . Your game can only invoke this method when the match state is [Ended](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/API-Reference-(Game-Services)#um_tbm_matchstatus) and no other participants have requested a rematch. If the call is successful, the Play Game services sends invitation notifications to all rematched opponents.
 
 To implement a rematch, use this method:
 ```csharp
@@ -178,7 +178,7 @@ We tried to create Unified turn-based matches API, however there is steel some d
 
 #### Participants
 
-Match participants is represented as the [UM_TBM_Participant](https://unionassets.com/ultimate-mobile/game-services-api-reference-494#um_tbm_participant) objects, and can be retrieved from the [UM_TBM_Match](https://unionassets.com/ultimate-mobile/game-services-api-reference-494#um_tbm_match).
+Match participants is represented as the [UM_TBM_Participant](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/API-Reference-(Game-Services)#um_tbm_participant) objects, and can be retrieved from the [UM_TBM_Match](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/API-Reference-(Game-Services)#um_tbm_match).
 
 **IOS.** Match has always participant objects count equals to available match slots, even when there is a pending participants. But only when player joins free slot of the match participant object, PlayerId and DisplayName will be filled. You can find out if participant has joint player using the **IsPlayerDefined** property.
 
@@ -208,7 +208,7 @@ Android
 
 ### Tips and Tricks
 
-1) Visi [Turn-Based Scripting API](https://unionassets.com/ultimate-mobile/game-services-api-reference-494#turn-based-multiplayer) chapter to find out events with more methods and features.
+1) Visi [Turn-Based Scripting API](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/API-Reference-(Game-Services)#turn-based-multiplayer) chapter to find out events with more methods and features.
 
 21) If you have matches list UI in your game, you should subscribe at least to the following events:
 
@@ -229,7 +229,7 @@ Updated Matches and Invitations list can always be retrieved as shown on the cod
     	Debug.Log(invite.Id);
     }
 ```
-3) Instead of using methods from [Matchmaker](https://unionassets.com/ultimate-mobile/game-services-api-reference-494#itbm_matchmaker), it can be also used from the match object, for example, following lines of code performing same actions:
+3) Instead of using methods from [Matchmaker](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/API-Reference-(Game-Services)#itbm_matchmaker), it can be also used from the match object, for example, following lines of code performing same actions:
 ```csharp
     UM_TBM_Match Match = GetMatch();
 
@@ -237,4 +237,4 @@ Updated Matches and Invitations list can always be retrieved as shown on the cod
     //or
     Match.Remove()
 ```
-4) [UM_TBM_Match](https://unionassets.com/ultimate-mobile/game-services-api-reference-494#um_tbm_match) and [UM_TBM_Participant](https://unionassets.com/ultimate-mobile/game-services-api-reference-494#um_tbm_participant) has lot's of features that can be used to make your life easier especially if you are making TBM match for 2 player.
+4) [UM_TBM_Match](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/API-Reference-(Game-Services)#um_tbm_match) and [UM_TBM_Participant](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/API-Reference-(Game-Services)#um_tbm_participant) has lot's of features that can be used to make your life easier especially if you are making TBM match for 2 player.
