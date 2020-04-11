@@ -23,17 +23,17 @@ You can also find out the current connection state with the IsConnected property
 ```csharp
     UM_InAppPurchaseManager.Client.IsConnected
 ```
-If a connection is failed (for example, no internet connection available) you can try to call the **Connect** method later, but you can't use any of billing API before [UM_InAppPurchaseManager](https://unionassets.com/ultimate-mobile/api-reference-593#um_inapppurchasemanager) is successfully initialized.
+If a connection is failed (for example, no internet connection available) you can try to call the **Connect** method later, but you can't use any of billing API before [UM_InAppPurchaseManager](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/API-Reference#um_inapppurchasemanager) is successfully initialized.
 
 ### Retrieving In-App product info
 
-After completing a [Setup](https://unionassets.com/ultimate-mobile/setup-225) step, info about your products is already filled. However, after you have successfully connected to a billing service, you can get more information about your items like a localised price, for example.
+After completing a [Setup](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Setup) step, info about your products is already filled. However, after you have successfully connected to a billing service, you can get more information about your items like a localised price, for example.
 
-List of all registred product models is available with the **InAppProducts** property of the [UM_InAppPurchaseManager](https://unionassets.com/ultimate-mobile/api-reference-593#um_inapppurchasemanager) class. See the code snippet below:
+List of all registred product models is available with the **InAppProducts** property of the [UM_InAppPurchaseManager](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/API-Reference#um_inapppurchasemanager) class. See the code snippet below:
 ```csharp
     UM_InAppPurchaseManager.InAppProducts;
 ```
-You can also get product template using the following [UM_InAppPurchaseManager](https://unionassets.com/ultimate-mobile/api-reference-593#um_inapppurchasemanager) methods:
+You can also get product template using the following [UM_InAppPurchaseManager](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/API-Reference#um_inapppurchasemanager) methods:
 ```csharp
     static UM_InAppProduct GetProductById(string id);
     static UM_InAppProduct GetProductByIOSId(string id);
@@ -41,7 +41,7 @@ You can also get product template using the following [UM_InAppPurchaseManager](
     static UM_InAppProduct GetProductByAmazonId(string id);
     static UM_InAppProduct GetProductByWp8Id(string id);
 ```
-More information about loaded product template can be retrieved with [UM_InAppProduct](https://unionassets.com/ultimate-mobile/api-reference-593#um_inappproduct) class.
+More information about loaded product template can be retrieved with [UM_InAppProduct](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/API-Reference#um_inappproduct) class.
 
 The code snippet below shows how to print a general products info:
 ```csharp
@@ -62,13 +62,13 @@ The code snippet below shows how to print a general products info:
 
 You purchase flow should look similar to the one below:
 
-*   Start purchase using the [Purchase](https://unionassets.com/ultimate-mobile/coding-guidelines-226#start-purchase-and-subscribe-to-a-complete-event) method
+*   Start purchase using the [Purchase](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Coding-Guidelines#start-purchase-and-subscribe-to-a-complete-event) method
 *   Lock the user interface and wait for a complete event
 *   If a complete event is succeeded, it will be processed to a next step. Otherwise, show user and error message and finish the purchase flow.
-*   **(Optional)** [Validate purchase info](https://unionassets.com/ultimate-mobile/validation-434)
+*   **(Optional)** [Validate purchase info](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Validation)
 *   Use **Consume** method (only for the **consumable** items like coins, point, energy, etc..)
 *   Reward your customer for a purchase
-*   **(Optional)** [Finish purchase flow](https://unionassets.com/ultimate-mobile/platform-behavior-differences-591#finish-transaction-manually)
+*   **(Optional)** [Finish purchase flow](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Platform-behavior-differences#finish-transaction-manually)
 
 See the following code snippets as the example how to execute the steps described above.
 
