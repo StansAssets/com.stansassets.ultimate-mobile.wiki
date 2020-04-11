@@ -98,4 +98,4 @@ You may always check if a product has been already purchased with **IsProductPur
 ```
 The Ultimate Mobile combines API for a lot of the different platforms. We created a wrapper that allows you to implement InApps API only once, and it will work on all supported platforms.
 
-However, you should know about the [differences and possibilities on other platforms](https://unionassets.com/ultimate-mobile/platform-behavior-differences-591).
+However, you should know about the [differences and possibilities on other platforms](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Platform-behavior-differences).
