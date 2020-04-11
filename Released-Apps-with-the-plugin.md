@@ -70,7 +70,7 @@ Thank you for using the Ultimate Mobile Plugin. We appreciate your feedbacks and
 
 ![Released Apps with the plugin8](https://user-images.githubusercontent.com/63166821/79040303-3896dd00-7bf0-11ea-8cd7-ba63313f67a3.png)
 
-[Crazzy](https://play.google.com/store/apps/details?id=com.SKEntertainments.crazzywelder&hl=en) [Welder](https://play.google.com/store/apps/details?id=com.SKEntertainments.crazzywelder&hl=en)
+[Crazzy Welder](https://play.google.com/store/apps/details?id=com.SKEntertainments.crazzywelder&hl=en)
 
 </td>
 
