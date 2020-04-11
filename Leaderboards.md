@@ -23,7 +23,7 @@ Or you can also show the default UI for the specific leaderboard, as showed with
 ```
 Score reporting.
 
-You can report new high score using **SubmitScore** method. As soon as the score is reported, you will get **ActionScoreSubmitted** action fired with the [UM_LeaderboardResult](https://unionassets.com/ultimate-mobile/leaderboards-252#um_leaderboardresult) inside. See the code snippet below:
+You can report new high score using **SubmitScore** method. As soon as the score is reported, you will get **ActionScoreSubmitted** action fired with the [UM_LeaderboardResult](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Leaderboards#um_leaderboardresult) inside. See the code snippet below:
 ```csharp
     UM_GameServiceManager.ActionScoreSubmitted += HandleActionScoreSubmitted;
     UM_GameServiceManager.Instance.SubmitScore(leaderBoardId, hiScore);
