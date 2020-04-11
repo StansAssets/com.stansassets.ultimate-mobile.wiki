@@ -1,8 +1,8 @@
 The camera and gallery API allow you to read images from camera and gallery, and save an image from your app to the device gallery.
 
-**Saving** [<u>Texture2D</u>](/redirect?url=http%3A%2F%2Fdocs.unity3d.com%2FScriptReference%2FTexture2D.html) **to the gallery.**
+**Saving** [<u>Texture2D</u>](https://docs.unity3d.com/ScriptReference/Texture2D.html) **to the gallery.**
 
-Note: Texture Should be marked as [<u>readable</u>](/redirect?url=http%3A%2F%2Fdocs.unity3d.com%2FScriptReference%2FTextureImporter-isReadable.html).
+Note: Texture Should be marked as [<u>readable</u>](http://docs.unity3d.com/ScriptReference/TextureImporter-isReadable.html).
 ```csharp
     UM_Camera.instance.SaveImageToGalalry(hello_texture);
 ```
@@ -24,7 +24,7 @@ The example how to listen for image save event:
            }
     }
 ```
-**Getting** [<u>Texture2D</u>](/redirect?url=http%3A%2F%2Fdocs.unity3d.com%2FScriptReference%2FTexture2D.html) **from Camera or Gallery.**
+**Getting** [<u>Texture2D</u>](https://docs.unity3d.com/ScriptReference/Texture2D.html) **from Camera or Gallery.**
 
 Subscribe to the image load event:
 ```csharp
