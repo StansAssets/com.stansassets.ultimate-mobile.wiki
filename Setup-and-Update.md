@@ -8,7 +8,7 @@ Press the **Install Plugin** button. After the successful installation you shoul
 
 ![SetupandUpdate2](https://user-images.githubusercontent.com/63166821/79037638-adabe780-7bdb-11ea-954b-7e04889c3111.png)
 
-Since Android is based functionally on the [Android Native](/redirect?url=https%3A%2F%2Fwww.assetstore.unity3d.com%2Fen%2F%23%21%2Fcontent%2F10825) plugin, you may want to read the following articles:
+Since Android is based functionally on the [Android Native](https://assetstore.unity.com/packages/tools/integration/android-native-plugin-10825) plugin, you may want to read the following articles:
 
 *   [Android Native Plugin Compatibility](https://unionassets.com/android-native-plugin/compatibility-154)
 *   [Android Native Plugin Manifest Requirements](https://unionassets.com/android-native-plugin/apis-and-requirements-192)
