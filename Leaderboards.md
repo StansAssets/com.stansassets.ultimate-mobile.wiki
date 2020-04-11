@@ -37,7 +37,7 @@ You can report new high score using **SubmitScore** method. As soon as the score
     	}
     }
 ```
-The code snippet below shows how to get current player's global score from the specific leaderboard. The method will return the [UM_Score](https://unionassets.com/ultimate-mobile/leaderboards-252#um_score) object which can be used to get score in the format you need.
+The code snippet below shows how to get current player's global score from the specific leaderboard. The method will return the [UM_Score](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.GameServices.UM_Score.html) object which can be used to get score in the format you need.
 ```csharp
     UM_Score playerScore = res.Leaderboard.GetCurrentPlayerScore(UM_TimeSpan.ALL_TIME, UM_CollectionType.GLOBAL);
 ```
@@ -53,7 +53,7 @@ This can be useful if you want to create your own UI to display leaderboard scor
     void LoadTopScores(string leaderboardId, int maxResults, UM_TimeSpan timeSpan = UM_TimeSpan.ALL_TIME, UM_CollectionType collection = UM_CollectionType.GLOBAL);
     void LoadTopScores(UM_Leaderboard leaderboard, int maxResults, UM_TimeSpan timeSpan = UM_TimeSpan.ALL_TIME, UM_CollectionType collection = UM_CollectionType.GLOBAL);
 ```
-Any for those methods will trigger the **ActionScoresListLoaded** event, with the [UM_LeaderboardResult](https://unionassets.com/ultimate-mobile/leaderboards-252#um_leaderboardresult) inside. After scores data is loaded you may use [UM_Leaderboard](https://unionassets.com/ultimate-mobile/leaderboards-252#um_leaderboard) methods to retrieve users' score data and display it with your custom UI.
+Any for those methods will trigger the **ActionScoresListLoaded** event, with the [UM_LeaderboardResult](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Leaderboards#um_leaderboardresult) inside. After scores data is loaded you may use [UM_Leaderboard](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Leaderboards#um_leaderboard) methods to retrieve users' score data and display it with your custom UI.
 
 ### References
 
