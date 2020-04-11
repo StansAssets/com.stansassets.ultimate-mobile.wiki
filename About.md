@@ -2,13 +2,13 @@
 
 Ultimate Mobile is a combo package which contains the following assets.
 
-*   Android Native Plugin ( [Get from Asset Store](https://www.assetstore.unity3d.com/en/#!/content/10825) | [Documentation](https://unionassets.com/android-native-plugin/manual) )
-*   IOS Native ( [Get from Asset Store](https://www.assetstore.unity3d.com/en/#!/content/7421) | [Documentation](https://unionassets.com/iosnative/manual) )
-*   WP8 Native ( [Get from Asset Store](https://www.assetstore.unity3d.com/en/#!/content/18539) | [Documentation](https://unionassets.com/wp8-native/manual) )
-*   Amazon Native ( [Get from Asset Store](https://www.assetstore.unity3d.com/en/#!/content/22345) | [Documentation](https://unionassets.com/amazon-native/manual) )
-*   Google Mobile Ads SDK ( [Get from Asset Store](https://www.assetstore.unity3d.com/en/#!/content/14835) | [Documentation](https://unionassets.com/google-mobile-ads-sdk/manual) )
-*   Google Analytics SDK ( [Get from Asset Store](https://www.assetstore.unity3d.com/en/#!/content/16317) | [Documentation](https://unionassets.com/google-analytics-sdk/manual) )
-*   Mobile Native PopUps ( [Get from Asset Store](https://www.assetstore.unity3d.com/en/#!/content/18479) | [Documentation](https://unionassets.com/mobile-native-popups/manual) )
+*   Android Native Plugin ( [Get from Asset Store](https://assetstore.unity.com/packages/tools/integration/android-native-plugin-10825) | [Documentation](https://unionassets.com/android-native-plugin/manual) )
+*   IOS Native ( [Get from Asset Store](https://assetstore.unity.com/packages/tools/integration/ios-native-7421) | [Documentation](https://unionassets.com/iosnative/manual) )
+*   WP8 Native ( [Get from Asset Store](https://assetstore.unity.com/packages/tools/integration/wp8-native-18539) | [Documentation](https://unionassets.com/wp8-native/manual) )
+*   Amazon Native ( [Get from Asset Store](https://assetstore.unity.com/packages/tools/integration/amazon-native-22345) | [Documentation](https://unionassets.com/amazon-native/manual) )
+*   Google Mobile Ads SDK ( [Get from Asset Store](https://assetstore.unity.com/packages/tools/integration/google-mobile-ads-sdk-14835) | [Documentation](https://unionassets.com/google-mobile-ads-sdk/manual) )
+*   Google Analytics SDK ( [Get from Asset Store](https://assetstore.unity.com/packages/3d/characters/google-analytics-sdk-16317) | [Documentation](https://unionassets.com/google-analytics-sdk/manual) )
+*   Mobile Native PopUps ( [Get from Asset Store](https://assetstore.unity.com/packages/tools/integration/mobile-native-popups-18479) | [Documentation](https://unionassets.com/mobile-native-popups/manual) )
 
 As the bonus package also contains Unified API for:
 
