@@ -11,4 +11,4 @@ Each platfrom has its own validation approach, explore the guidelines below to f
 
 **Android**
 
-*   [Google](https://unionassets.com/android-native-plugin/transactions-validation-553) [Transactions Validation](https://unionassets.com/android-native-plugin/transactions-validation-553)
+*   [Google Transactions Validation](https://unionassets.com/android-native-plugin/transactions-validation-553)
