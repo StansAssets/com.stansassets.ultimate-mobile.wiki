@@ -1,1 +1,0 @@
-The approach is the same as described [here](https://unionassets.com/android-native-plugin/using-plugins-with-java-script-201).
