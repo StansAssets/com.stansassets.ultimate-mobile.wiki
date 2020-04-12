@@ -31,7 +31,7 @@ Let's say you want to check if a certain app is installed on the device. You can
 But as you see, there are not possibilities to provide a cross-platform API that will allow you to make the same flow for both platforms.
 
 Here is another example for you. The [In App Purchases](https://unionassets.com/ultimate-mobile-pro/manual#in-app-purchases). We managed to design flow that will work for both platforms. But there is no way to wrap validation flow in a cross-platform API. This is the exact case when you need to use a combination of cross-platform and system native API. Check out the example.
-
+```csharp
     using SA.iOS.StoreKit;
     using SA.CrossPlatform.InApp;
     using SA.Android.Vending.Billing;
@@ -82,7 +82,7 @@ Here is another example for you. The [In App Purchases](https://unionassets.com/
 
         }
     }
-
+```
 ## Pro-line principles
 
 Apart from all the statements above, the Ultimate Mobile will inherit all the pro-line plugins development principles:
