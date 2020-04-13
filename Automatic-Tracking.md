@@ -1,0 +1,3 @@
+The [Analytics Service UI](https://unionassets.com/ultimate-mobile-pro/getting-started-807) allows you to set you to list the events and data you want to automatically be listed to the analytics services. As you may see in the screenshot below, the automatic tracking toggles are pretty much self-explanatory. But if you will have any trouble never hesitate to get in touch with us.
+
+![Automatic Tracking](https://user-images.githubusercontent.com/63166821/79126518-c3bad300-7da8-11ea-826f-f17f33019538.jpg)
