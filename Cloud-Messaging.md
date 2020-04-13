@@ -1,0 +1,1 @@
+The Firebase Cloud Messaging can be used via [Android Native API](https://unionassets.com/android-native-pro/cloud-messaging-751). Cloud Messaging will work on both iOS and Android platforms.
