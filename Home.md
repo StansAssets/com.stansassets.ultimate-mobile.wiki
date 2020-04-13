@@ -16,7 +16,7 @@ Supported platforms and the number of features will continuously grow. At the sa
 - **Controls Cost**. No longer need to spend on developing apps for every individual platform separately.
 - **Sameness and Uniformity**. Using cross-platform app development ensures that the overall look of the app can be maintained across all platforms since the same set of codes are being utilized.
 
-### What you else plugin does under the hood.
+### Under the hood.
 We've been working with native services for quite a while, and as you may expect, each platform has its own "know issues" and "not really obvious flows/workarounds"  you need to know when you want to make a robust native service implementation. 
 Let me give you an example. Let's say you want your user to sign in with the **Google Play**. 
 Here are some items you should know:
