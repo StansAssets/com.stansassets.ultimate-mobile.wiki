@@ -1,6 +1,6 @@
 The article will describe the cross-platform camera-related API available with the plugin. Make sure that camera service is enabled inside the [Plugin Editor UI](https://unionassets.com/ultimate-mobile-pro/plugin-editor-ui-736). Once you've activated the platforms you interested in, you may use Camera API, as described with the code samples below.
 
-![](https://d19oqafiwfkr0c.cloudfront.net/content-image/original-36a377d8-5bc5b0d3c86fd.jpg)
+![CameraAPI](https://user-images.githubusercontent.com/63166821/79124139-586f0200-7da4-11ea-9475-bb75103f52e9.jpg)
 
 **Note:** If your application is locked to the landscape mode, you may have issues with iOS camera view. Please check [iOS Native documentation](https://unionassets.com/ios-native-pro/capture-image-from-camera-625) for a workaround.
 
