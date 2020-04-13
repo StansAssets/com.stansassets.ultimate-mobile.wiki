@@ -1,0 +1,1 @@
+The Firebase Analytics can be used via [Android Native API](https://unionassets.com/android-native-pro/analytics-752). Cloud Messaging will work on both iOS and Android platforms.
