@@ -1,4 +1,4 @@
-The code snippet below shows you how to load all user phonebook contacts. Use the **UM_Application.ContactsService** as an entry point. Loaded contact entries will be represented as **UM_iContact** instance.
+The code snippet below shows you how to load all user phonebook contacts. Use the [**UM_Application.ContactsService**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.App.UM_Application.html#SA_CrossPlatform_App_UM_Application_ContactsService) as an entry point. Loaded contact entries will be represented as [**UM_iContact**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.App.UM_iContact.html) instance.
 ```csharp
     using SA.CrossPlatform.App;
     ...
