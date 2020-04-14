@@ -56,7 +56,7 @@ product.IsActive - Is a very important field.
 
 #### **Get Native Product Info**
 
-But **UM_iProduct** only provides limited information of the product, so how can you get a platfrom spesific product model? Well, see the code smaple below:
+But [**UM_iProduct**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.InApp.UM_iProduct.html) only provides limited information of the product, so how can you get a platfrom spesific product model? Well, see the code smaple below:
 ```csharp
     using SA.iOS.StoreKit;
     using SA.CrossPlatform.InApp;
