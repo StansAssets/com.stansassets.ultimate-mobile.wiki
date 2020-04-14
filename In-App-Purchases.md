@@ -54,7 +54,7 @@ Action will start a purchase flow. You need to set id of in-app product in the f
 
 **Events:**
 
-No events are fired, use the [UM_TransactionObserver](https://unionassets.com/ultimate-mobile-pro/in-app-purchases-798#um_billing-events-listener) to observe billing events.
+No events are fired, use the [UM_TransactionObserver](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/In-App-Purchases#um_transactionobserver) to observe billing events.
 
 **Fileds:**
 
@@ -66,4 +66,4 @@ Use this action to restore purchased products.
 
 **Events:**
 
-No events are fired, use the [UM_TransactionObserver](https://unionassets.com/ultimate-mobile-pro/in-app-purchases-798#um_billing-events-listener) to observe billing events.
+No events are fired, use the [UM_TransactionObserver](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/In-App-Purchases#um_transactionobserver) to observe billing events.
