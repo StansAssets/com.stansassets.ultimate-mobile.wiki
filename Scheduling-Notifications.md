@@ -25,10 +25,10 @@ Make sure you request Authorization before scheduling a notification.
 
 The steps for configuring a local notification are as follows:
 
-1.  Create and configure an **UM_Notification** object with the notification details.
-2.  Create an **UM_TimeIntervalNotificationTrigger** object to describe the conditions under which the notification is delivered.
-3.  Create an **UM_NotificationRequest** object with the content and trigger information.
-4.  Call the **UM_NotificationCenter.Client.AddNotificationRequest** method to schedule the notification.
+1.  Create and configure an [**UM_Notification**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.Notifications.UM_Notification.html) object with the notification details.
+2.  Create an [**UM_TimeIntervalNotificationTrigger**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.Notifications.UM_TimeIntervalNotificationTrigger.html) object to describe the conditions under which the notification is delivered.
+3.  Create an [**UM_NotificationRequest**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.Notifications.UM_NotificationRequest.html) object with the content and trigger information.
+4.  Call the [**UM_NotificationCenter.Client.AddNotificationRequest**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.Notifications.UM_iNotificationsClient.html#SA_CrossPlatform_Notifications_UM_iNotificationsClient_AddNotificationRequest_SA_CrossPlatform_Notifications_UM_NotificationRequest_Action_SA_Result__) method to schedule the notification.
 
 See the code example below:
 ```csharp
@@ -61,5 +61,5 @@ See the code example below:
 
 From the previous example, you probably notice that you may provide sound and icons to the local notification. But before you can do this, make sure you've configured sounds and icon for each platform you are going to use. See the customization guide for supported platform below:
 
-*   [iOS](https://unionassets.com/ios-native-pro/scheduling-notifications-633)
-*   [Android](https://unionassets.com/android-native-pro/local-notifications-684#displaying-notifications)
+*   [iOS](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Scheduling-Notifications)
+*   [Android](https://github.com/StansAssets/com.stansassets.android-native/wiki/Scheduling-Notifications)
