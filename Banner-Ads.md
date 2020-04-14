@@ -16,7 +16,7 @@ You need to load the banner content before you can display it.
         }
     });
 ```
-The load banner status can always be accessed via **IsReady** property.
+The load banner status can always be accessed via [**IsReady**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.Advertisement.UM_iBannerAds.html#SA_CrossPlatform_Advertisement_UM_iBannerAds_IsReady) property.
 ```csharp
     bool ready = client.Banner.IsReady;
 ```
