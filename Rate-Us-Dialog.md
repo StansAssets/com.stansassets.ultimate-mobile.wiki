@@ -2,10 +2,10 @@ You can ask users to rate and review your app at appropriate times throughout th
 
 See the example below:
 ```csharp
-    SA.CrossPlatform.UI;
-    ...
+SA.CrossPlatform.UI;
+...
 
-    UM_ReviewController.RequestReview();
+UM_ReviewController.RequestReview();
 ```
 You can't get the result of the review request, or find out how many stars user has given your app. The reason is, Apple & Google wants users to only do a fair review, and this is prohibited for app developers to give any kind of reward to users for a positive feedback.
 
