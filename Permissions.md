@@ -9,7 +9,7 @@ Use [**UM_Permissions**](https://api.stansassets.com/ultimate-mobile/SA.CrossPla
 *   Camera
 *   Photos
 
-The **UM_IPermission** client interface is pretty simple to use, see the declaration below:
+The [**UM_IPermission**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.App.UM_IPermission.html) client interface is pretty simple to use, see the declaration below:
 ```csharp
 namespace SA.CrossPlatform.App
 {
