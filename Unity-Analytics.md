@@ -17,9 +17,9 @@ The **Unity Analytics** is available out of the box, so do not need to do any ad
 
 Those setting can also be provided via the code if you prefer, see the code snippet below:
 ```csharp
-    using SA.CrossPlatform;
-    ...
+using SA.CrossPlatform;
+...
 
-    UM_Settings.Instance.Analytics.UnityClient.LimitUserTracking = true;
-    UM_Settings.Instance.Analytics.UnityClient.DeviceStatsEnabled = true;
+UM_Settings.Instance.Analytics.UnityClient.LimitUserTracking = true;
+UM_Settings.Instance.Analytics.UnityClient.DeviceStatsEnabled = true;
 ```
