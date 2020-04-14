@@ -16,20 +16,20 @@ Feel free to fill setting using the Editor UI. See the screenshot below.
 
 In case you prefer to fill setting using scripting, you can also do this. Please see the code sample below:
 ```csharp
-    using SA.CrossPlatform.Advertisement
-    ...
+using SA.CrossPlatform.Advertisement
+...
 
-    var settins = UM_UnityAdsSettings.Instance;
-    var android = settins.AndroidIds;
+var settins = UM_UnityAdsSettings.Instance;
+var android = settins.AndroidIds;
 
-    android.AppId = "2941900";
-    android.BannerId = "banner";
-    android.RewardedId = "video";
-    android.NonRewardedId = "rewardedVideo";
+android.AppId = "2941900";
+android.BannerId = "banner";
+android.RewardedId = "video";
+android.NonRewardedId = "rewardedVideo";
 
-    var ios = settins.IOSIds;
-    ios.AppId = "2941899";
-    ios.BannerId = "banner";
-    ios.RewardedId = "video";
-    ios.NonRewardedId = "rewardedVideo";
+var ios = settins.IOSIds;
+ios.AppId = "2941899";
+ios.BannerId = "banner";
+ios.RewardedId = "video";
+ios.NonRewardedId = "rewardedVideo";
 ```
