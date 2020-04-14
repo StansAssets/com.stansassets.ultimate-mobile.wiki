@@ -14,7 +14,7 @@ First of all the ads has to be loaded before you can display it. See the code sn
         }
     });
 ```
-The load status can always be accessed via **IsReady** property.
+The load status can always be accessed via [**IsReady**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.Advertisement.UM_iNonRewardedAds.html#SA_CrossPlatform_Advertisement_UM_iNonRewardedAds_IsReady) property.
 ```csharp
     bool ready = client.NonRewardedAds.IsReady;
 ```
