@@ -40,22 +40,22 @@ Feel free to fill setting using the Editor UI. See the screenshot below.
 
 In case you prefer to fill setting using scripting, you can also do this. Please see the code sample below:
 ```csharp
-    using SA.CrossPlatform.Advertisement
-    ...
+using SA.CrossPlatform.Advertisement
+...
 
-    var settins = UM_GoogleAdsSettings.Instance;
-    var android = settins.AndroidIds;
+var settins = UM_GoogleAdsSettings.Instance;
+var android = settins.AndroidIds;
 
-    android.AppId = "ca-app-pub-6101605888755494~6591356173";
-    android.BannerId = "ca-app-pub-6101605888755494/8666994797";
-    android.RewardedId = "ca-app-pub-6101605888755494/4727749786";
-    android.NonRewardedId = "ca-app-pub-6101605888755494/6084105626";
+android.AppId = "ca-app-pub-6101605888755494~6591356173";
+android.BannerId = "ca-app-pub-6101605888755494/8666994797";
+android.RewardedId = "ca-app-pub-6101605888755494/4727749786";
+android.NonRewardedId = "ca-app-pub-6101605888755494/6084105626";
 
-    var ios = settins.IOSIds;
-    ios.AppId = "ca-app-pub-6101605888755494~3384895876";
-    ios.BannerId = "ca-app-pub-6101605888755494/5025280606";
-    ios.RewardedId = "ca-app-pub-6101605888755494/7756628990";
-    ios.NonRewardedId = "ca-app-pub-6101605888755494/2207545572";
+var ios = settins.IOSIds;
+ios.AppId = "ca-app-pub-6101605888755494~3384895876";
+ios.BannerId = "ca-app-pub-6101605888755494/5025280606";
+ios.RewardedId = "ca-app-pub-6101605888755494/7756628990";
+ios.NonRewardedId = "ca-app-pub-6101605888755494/2207545572";
 ```
 **Note:** Please note **NonRewarded** ads type stands for **Interstitial** Admob ads type.
 
@@ -71,9 +71,9 @@ If a user has consented to receive only non-personalized ads, you can configure 
 
 Or using C#
 ```csharp
-    using SA.CrossPlatform.Advertisement
-    ...
+using SA.CrossPlatform.Advertisement
+...
 
-    var settins = UM_GoogleAdsSettings.Instance;
-    settins.NPA = false;
+var settins = UM_GoogleAdsSettings.Instance;
+settins.NPA = false;
 ```
