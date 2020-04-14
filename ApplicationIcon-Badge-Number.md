@@ -6,17 +6,17 @@ When the number in this property is 0, the system does not display a badge. When
 
 See the example below:
 ```csharp
-    using SA.CrossPlatform.Notifications;
-    ...
+using SA.CrossPlatform.Notifications;
+...
 
-    var client = UM_NotificationCenter.Client;
-    var content = new UM_Notification();
+var client = UM_NotificationCenter.Client;
+var content = new UM_Notification();
 
-    content.SetTitle("Title");
-    content.SetBody("Body message");
-    content.SetSmallIconName("myIcon.png");
-    content.SetSoundName("mySound.wav");
-    content.SetBadgeNumber(2);
+content.SetTitle("Title");
+content.SetBody("Body message");
+content.SetSmallIconName("myIcon.png");
+content.SetSoundName("mySound.wav");
+content.SetBadgeNumber(2);
 ```
 ## Platforms
 
