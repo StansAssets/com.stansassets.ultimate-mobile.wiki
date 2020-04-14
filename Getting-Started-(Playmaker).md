@@ -1,6 +1,6 @@
-We provide a set of [Playmaker](/redirect?url=https%3A%2F%2Fassetstore.unity.com%2Fpackages%2Ftools%2Fvisual-scripting%2Fplaymaker-368) actions for an Ultimate Mobile plugin. List of supported actions can be found in the next guides of Playmaker section.
+We provide a set of [Playmaker](https://assetstore.unity.com/packages/tools/visual-scripting/playmaker-368) actions for an Ultimate Mobile plugin. List of supported actions can be found in the next guides of Playmaker section.
 
-Before you begin, make sure that playmaker service is enabled. Playmaker service is located under [3rd-Party Services Tab](https://unionassets.com/ultimate-mobile-pro/services-ui-762).
+Before you begin, make sure that playmaker service is enabled. Playmaker service is located under [3rd-Party Services Tab](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/3rd-Party-Tab).
 
 Click on Playmaker service
 
@@ -8,17 +8,17 @@ Click on Playmaker service
 
 Follow instructions inside the service UI. To activate playmaker actions. You will need to complete 2 simple steps.
 
-1\. Make sure that the [Playmaker](/redirect?url=https%3A%2F%2Fassetstore.unity.com%2Fpackages%2Ftools%2Fvisual-scripting%2Fplaymaker-368) plugin is installed in your project.
+1\. Make sure that the [Playmaker](https://assetstore.unity.com/packages/tools/visual-scripting/playmaker-368) plugin is installed in your project.
 
-2\. Once the [Playmaker](/redirect?url=https%3A%2F%2Fassetstore.unity.com%2Fpackages%2Ftools%2Fvisual-scripting%2Fplaymaker-368) plugin is detected, the system will ask you to download Ultimate Mobile Addon.
+2\. Once the [Playmaker](https://assetstore.unity.com/packages/tools/visual-scripting/playmaker-368) plugin is detected, the system will ask you to download Ultimate Mobile Addon.
 
 There are a few reasons why you need to download an additional package.
 
 1.  I want an initial package to be as clean as possible
 2.  The code in add-on is based on 3-rd party SDK. The playmaker in this case.
-3.  I can't keep those scripts inside [Plugins](https://unionassets.com/redirect?url=https%3A%2F%2Fdocs.unity3d.com%2FManual%2FSpecialFolders.html) folder, so Addon has to be located outside of the [Plugins](https://unionassets.com/redirect?url=https%3A%2F%2Fdocs.unity3d.com%2FManual%2FSpecialFolders.html) folder.
+3.  I can't keep those scripts inside [Plugins](https://docs.unity3d.com/Manual/SpecialFolders.html) folder, so Addon has to be located outside of the [Plugins](https://docs.unity3d.com/Manual/SpecialFolders.html) folder.
 
-[Download an Add-on using this URL.](https://unionassets.com/redirect?url=https%3A%2F%2Fwww.dropbox.com%2Fs%2Fe3lkqyetumf7ebf%2Fum_addon.unitypackage%3Fdl%3D0)
+[Download an Add-on using this URL.](https://www.dropbox.com/s/e3lkqyetumf7ebf/um_addon.unitypackage?dl=0)
 
 Please note that you only need a **PlayMakerAddon**.
 
