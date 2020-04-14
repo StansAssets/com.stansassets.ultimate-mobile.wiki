@@ -1,4 +1,4 @@
-Use the **UM_Application.GalleryService** entry point for picking images from the drive storage. Make sure that gallery service is enabled inside the [Plugin Editor UI](https://unionassets.com/ultimate-mobile-pro/plugin-editor-ui-736).
+Use the [**UM_Application.GalleryService**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.App.UM_Application.html#SA_CrossPlatform_App_UM_Application_GalleryService) entry point for picking images from the drive storage. Make sure that gallery service is enabled inside the [Plugin Editor UI](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Plugin-Editor-UI).
 
 ![PickfromGallery](https://user-images.githubusercontent.com/63166821/79123969-01692d00-7da4-11ea-99bf-5961c96cc8dc.jpg)
 Once you've activated the platforms you interested in, you may use Gallery API, as described with the code samples below.
