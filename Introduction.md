@@ -26,7 +26,7 @@ You should also be aware of, then no matter how hard we try to make cross-platfo
 Let's say you want to check if a certain app is installed on the device. You can do this for both platforms using our plugins.
 
 *   On Android, you can use [PackageManager](https://unionassets.com/android-native-pro/packagemanager-707#check-if-app-installed)**,** and check app by its bundle id **"com.facebook.katana"**.
-*   On iOS, you can't use bundle id, but you can use [UIKit](https://unionassets.com/ios-native-pro/url-queries-schemes-607#how-to-check-programmatically-if-an-app-is-installed) [framework](https://unionassets.com/ios-native-pro/url-queries-schemes-607#how-to-check-programmatically-if-an-app-is-installed) check if certain URL Scheme is registered in a system, and make a conclusion. For example, if **"fb://"** scheme is registered - it means that the Facebook app is Installed.
+*   On iOS, you can't use bundle id, but you can use [UIKit framework](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Using-URL-Schemes#how-to-check-programmatically-if-app-is-installed) check if certain URL Scheme is registered in a system, and make a conclusion. For example, if **"fb://"** scheme is registered - it means that the Facebook app is Installed.
 
 But as you see, there are not possibilities to provide a cross-platform API that will allow you to make the same flow for both platforms.
 
