@@ -4,12 +4,12 @@ The locale object returned by a [**GetCurrentLocale()**](https://api.stansassets
 
 See the code snippet how to print locale info below:
 ```csharp
-    using SA.CrossPlatform.App;
-    ...
+using SA.CrossPlatform.App;
+...
 
-    var currentLocale = UM_Locale.GetCurrentLocale();
-    Debug.Log("currentLocale.CountryCode: " + currentLocale.CountryCode);
-    Debug.Log("currentLocale.CurrencyCode: " + currentLocale.CurrencyCode);
-    Debug.Log("currentLocale.LanguageCode: " + currentLocale.LanguageCode);
-    Debug.Log("currentLocale.CurrencySymbol: " + currentLocale.CurrencySymbol);
+var currentLocale = UM_Locale.GetCurrentLocale();
+Debug.Log("currentLocale.CountryCode: " + currentLocale.CountryCode);
+Debug.Log("currentLocale.CurrencyCode: " + currentLocale.CurrencyCode);
+Debug.Log("currentLocale.LanguageCode: " + currentLocale.LanguageCode);
+Debug.Log("currentLocale.CurrencySymbol: " + currentLocale.CurrencySymbol);
 ```
