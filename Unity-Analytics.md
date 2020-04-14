@@ -1,6 +1,6 @@
 **Unity Analytics** is a simple but powerful data platform that provides **analytics** for your Unity game. Find out who the players are in your game and their in-game behavior.
 
-**Important:** For information about EU General Data Protection Regulation (GDPR) compliance, see [Unity Analytics and the EU General Data Protection Regulation](/redirect?url=https%3A%2F%2Fdocs.unity3d.com%2FManual%2FUnityAnalyticsDataPrivacy.html).
+**Important:** For information about EU General Data Protection Regulation (GDPR) compliance, see [Unity Analytics and the EU General Data Protection Regulation](https://docs.unity3d.com/Manual/UnityAnalyticsDataPrivacy.html).
 
 Platforms supported:
 
