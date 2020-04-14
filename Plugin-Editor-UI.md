@@ -2,7 +2,7 @@ Your main control hub is the plugin editor UI. It contains verity of different s
 
 There reason why we giving and the ability to enable/disable certain modules is because we know that as a good developer you want to keep your project as clean as possible. That's why you can and should enable only features (API's) you are going to use in your project. You may also notice that some features are enabled but default cannot be disabled. The reason for this - if the Ultimate Mobile does not give the ability to disable certain feature it means that there is no point of disabling it since it based on frameworks and API's that are provided by Unity / iOS / Android, by default, so disabling a feature will not save anything for you. For example, you may notice that [Camera API](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Camera-API) can't be disabled on iOS but can be disabled on Android. The reason is, that **iOS** part is based on [UIKit](https://unionassets.com/ios-native-pro/manual#uikit) framework that is available by default & required by Unity.
 
-Current native project requirements are always reflected in the [summary tab.](https://unionassets.com/ultimate-mobile-pro/summary-tab-768) Please note that all requirements displayed in the tab will be configurated an applied to a project automatically, no manual actions required.
+Current native project requirements are always reflected in the [summary tab.](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Summary-Tab) Please note that all requirements displayed in the tab will be configurated an applied to a project automatically, no manual actions required.
 
 Open UI using top bar menu Stan's Assets -> Cross-Platform -> Services. You will see the UI similar to the one a screenshot.
 
@@ -10,7 +10,7 @@ Open UI using top bar menu Stan's Assets -> Cross-Platform -> Services. You will
 
 #### #1 Current Plugin UI
 
-The tab bar of the plugin will allow you to switch between plugins UI without opening plugin windows. For example, if you switch to the iOS tab, you'll see the same [IOS Native Pro](https://unionassets.com/ios-native-pro/how-to-use-603) services UI. And if you will switch to Android, the [Android Native Plugin UI](https://unionassets.com/android-native-pro/how-to-use-android-native-pro-666) will be displayed in the same window.
+The tab bar of the plugin will allow you to switch between plugins UI without opening plugin windows. For example, if you switch to the iOS tab, you'll see the same [IOS Native Pro](https://github.com/StansAssets/com.stansassets.ios-native/wiki/How-to-use-IOS-Native-Pro) services UI. And if you will switch to Android, the [Android Native Plugin UI](https://github.com/StansAssets/com.stansassets.android-native/wiki/How-to-use-Android-Native-Pro) will be displayed in the same window.
 
 #### #2 Supported & Active Platforms
 
@@ -40,7 +40,7 @@ List of guides and feature links related to the selected service. Click on any y
 
 #### #3 Plugins
 
-List of plugins with status for different platforms the service is based on. You Can click on the plugin name, and you will be redirected to the plugin page where you can enable and set up selected service for the selected platform. For example, if you will click on Android (Google Play) you will be redirected to the [Android Native plugin Play Services page](https://unionassets.com/android-native-pro/getting-started-670).
+List of plugins with status for different platforms the service is based on. You Can click on the plugin name, and you will be redirected to the plugin page where you can enable and set up selected service for the selected platform. For example, if you will click on Android (Google Play) you will be redirected to the [Android Native plugin Play Services page](https://github.com/StansAssets/com.stansassets.android-native/wiki/Getting-Started).
 
 #### #4 Additional Settings
 
