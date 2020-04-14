@@ -2,7 +2,7 @@ You should verify purchase details that your app receives in before providing th
 
 The client-side validation is already on board with the plugin. But the only safe way to validate a transaction is the server side validation. The approach and API for different platfrom are not close enough, so there is now unified API for validation.
 
-However, you can get all required for validation info using native plugins API. See the [iOS](https://unionassets.com/ios-native-pro/receipt-validation-630) and [Android](https://unionassets.com/android-native-pro/transactions-validation-676) guides.
+However, you can get all required for validation info using native plugins API. See the [iOS](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Receipt-Validation) and [Android](https://github.com/StansAssets/com.stansassets.android-native/wiki/Transactions-Validation) guides.
 
 But here are basic flows that you need to implement for any platform.
 
