@@ -60,7 +60,7 @@ When you need to unschedule notification that wasn't yet delivered, use [**Remov
     var client = UM_NotificationCenter.Client;
     client.RemovePendingNotification(100);
 ```
-Or you can remove all of the pending notifications with the **RemoveAllPendingNotifications** method.
+Or you can remove all of the pending notifications with the [**RemoveAllPendingNotifications**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.Notifications.UM_iNotificationsClient.html#SA_CrossPlatform_Notifications_UM_iNotificationsClient_RemoveAllPendingNotifications) method.
 ```csharp
     using SA.CrossPlatform.Notifications;
     ...
