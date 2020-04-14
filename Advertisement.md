@@ -6,7 +6,7 @@ Initialize Ad Client. Make sure ad client is initialized before you use any othe
 
 **Fileds:**
 
-*   <u>Platform</u> [**UM_AdPlatform**] - one of the supported advertisement platforms.
+*   <u>Platform</u> [[**UM_AdPlatform**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.Advertisement.UM_AdPlatform.html)] - one of the supported advertisement platforms.
 
 **Events:**
 
@@ -19,7 +19,7 @@ Action will show ad banner. Banner will be loaded if it wasn't loaded before.
 
 **Fileds:**
 
-*   <u>Platform</u> [**UM_AdPlatform**] - one of the supported advertisement platforms.
+*   <u>Platform</u> [[**UM_AdPlatform**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.Advertisement.UM_AdPlatform.html)] - one of the supported advertisement platforms.
 
 #### **UM_HideBanner**
 
@@ -27,7 +27,7 @@ Action will hide ad banner.
 
 **Fileds:**
 
-*   <u>Platform</u> [**UM_AdPlatform**] - one of the supported advertisement platforms.
+*   <u>Platform</u> [[**UM_AdPlatform**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.Advertisement.UM_AdPlatform.html)] - one of the supported advertisement platforms.
 
 #### **UM_ShowNonRewardedAds**
 
@@ -35,7 +35,7 @@ Action will load and show non-rewarded ads.
 
 **Fileds:**
 
-*   <u>Platform</u> [**UM_AdPlatform**] - one of the supported advertisement platforms.
+*   <u>Platform</u> [[**UM_AdPlatform**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.Advertisement.UM_AdPlatform.html)] - one of the supported advertisement platforms.
 
 **Events:**
 
@@ -48,7 +48,7 @@ Action will load and show rewarded ads.
 
 **Fileds:**
 
-*   <u>Platform</u> [**UM_AdPlatform**] - one of the supported advertisement platforms.
+*   <u>Platform</u> [[**UM_AdPlatform**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.Advertisement.UM_AdPlatform.html)] - one of the supported advertisement platforms.
 
 **Events:**
 
