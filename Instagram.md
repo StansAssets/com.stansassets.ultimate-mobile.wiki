@@ -21,5 +21,5 @@ Sharing approach is the no different from sharing to another social media with U
 ```
 Please note, that you can use native sharing only if the application you want to share with is installed on a user device. There is no cross-platform API for detecting if the application is installed on the device since approaches of iOS and Android are very different. But both platforms provide the way to detect if the application is installed, check out the per-platform guides:
 
-*   [iOS](https://unionassets.com/ios-native-pro/url-queries-schemes-607#how-to-check-programmatically-if-an-app-is-installed)
-*   [Android](https://unionassets.com/android-native-pro/packagemanager-707#check-if-app-installed)
+*   [iOS](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Using-URL-Schemes#how-to-check-programmatically-if-app-is-installed)
+*   [Android](https://github.com/StansAssets/com.stansassets.android-native/wiki/PackageManager#check-if-app-installed)
