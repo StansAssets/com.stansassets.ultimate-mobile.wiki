@@ -1,4 +1,4 @@
-The `UM_WheelPickerDialog` is a simple dialog containing native `NumberPicker` for Android and `UIPickerView` for iOS. This component allows your app user to pick any data from wheel picker that you want.
+The [`UM_WheelPickerDialog`](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.UI.UM_WheelPickerDialog.html) is a simple dialog containing native `NumberPicker` for Android and `UIPickerView` for iOS. This component allows your app user to pick any data from wheel picker that you want.
 ```csharp
     using SA.CrossPlatform.UI;
 ```
@@ -22,4 +22,4 @@ Then just call `Show()` to show your picker:
         }
     });
 ```
-Also, you can look on native wheel pickers here for [iOS](https://unionassets.com/ios-native-pro/wheel-picker-dialog-839) and for [Android](https://unionassets.com/android-native-pro/wheel-picker-dialog-840).
+Also, you can look on native wheel pickers here for [iOS](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Wheel-Picker-Dialog) and for [Android](https://github.com/StansAssets/com.stansassets.android-native/wiki/Wheel-Picker-Dialog).
