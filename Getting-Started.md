@@ -16,5 +16,5 @@ The **iOS** and any other platform that might be added in future will have a sim
 
 I would also recommend you take a look on a native plugin's documentation as well. Since setting up process for platforms is described for each native plugin inside the plugin documentation. Plus you might find a non-cross-platform feature you would like to use.
 
-*   [iOS (Store Kit)](https://unionassets.com/ios-native-pro/manual#store-kit)
-*   [Android (Vending)](https://unionassets.com/android-native-pro/manual#vending)
+*   [iOS (Store Kit)](https://github.com/StansAssets/com.stansassets.ios-native/wiki#store-kit)
+*   [Android (Vending)](https://github.com/StansAssets/com.stansassets.android-native/wiki#vending)
