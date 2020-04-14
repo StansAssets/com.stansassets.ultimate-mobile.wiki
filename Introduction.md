@@ -11,7 +11,7 @@ This is a bundle that contains Stan's Assets best mobile native plugins inside w
 
 ### What you else should know about cross-platform API
 
-We've been working with native services for a quite a while, and believe it or now, but each platform has own "know issues" and "not really obvious flows/workaround" you need to know when you want to make a solid native service implementation. Let me give you an example. Let's say you want your user to sign in with [Google Play](https://unionassets.com/android-native-pro/manual#google-play), Did you know:
+We've been working with native services for a quite a while, and believe it or now, but each platform has own "know issues" and "not really obvious flows/workaround" you need to know when you want to make a solid native service implementation. Let me give you an example. Let's say you want your user to sign in with [Google Play](https://github.com/StansAssets/com.stansassets.android-native/wiki#google-play), Did you know:
 
 *   The difference between interactive & silent sign in?
 *   The difference between a user account and a user player objects?
@@ -30,7 +30,7 @@ Let's say you want to check if a certain app is installed on the device. You can
 
 But as you see, there are not possibilities to provide a cross-platform API that will allow you to make the same flow for both platforms.
 
-Here is another example for you. The [In App Purchases](https://unionassets.com/ultimate-mobile-pro/manual#in-app-purchases). We managed to design flow that will work for both platforms. But there is no way to wrap validation flow in a cross-platform API. This is the exact case when you need to use a combination of cross-platform and system native API. Check out the example.
+Here is another example for you. The [In App Purchases](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki#in-app-purchases). We managed to design flow that will work for both platforms. But there is no way to wrap validation flow in a cross-platform API. This is the exact case when you need to use a combination of cross-platform and system native API. Check out the example.
 ```csharp
     using SA.iOS.StoreKit;
     using SA.CrossPlatform.InApp;
@@ -94,7 +94,7 @@ Apart from all the statements above, the Ultimate Mobile will inherit all the pr
     *   Youwill never mix your and our classes
     *   Filename / Class name itself will tell you where it belongs
     *   By only looking on the class signature you will be able to understand how to use it properly.
-    *   Every public method and class should be documented. Of course, we have an [online documentation and guides](https://unionassets.com/ios-native-pro). But sometimes reading the method description is all you want to know.
+    *   Every public method and class should be documented. Of course, we have an [online documentation and guides](https://github.com/StansAssets/com.stansassets.ios-native/wiki). But sometimes reading the method description is all you want to know.
 *   **Nice looking and user-friendly settings editor.** This one is pretty simple with any third-party plugin you are adding to your cool project, you want to have a centralized, good-looking, and intuitive settings editor for it.
 
 *   **Ability to enable/disable modules.** This one also as simple as it is. You only want plugin parts that you are using. So if some feature requires additional frameworks or files, you want to have it disabled if you do not have the intent to use it in your project.
