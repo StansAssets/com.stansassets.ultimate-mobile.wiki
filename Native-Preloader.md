@@ -2,28 +2,28 @@ The Native preloader feature gives you the ability to show nice looking native p
 
 When you need to lock the screen, just call the [**LockScreen**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.UI.UM_Preloader.html#SA_CrossPlatform_UI_UM_Preloader_LockScreen) method:
 ```csharp
-    using SA.CrossPlatform.UI;
-    ...
+using SA.CrossPlatform.UI;
+...
 
-    UM_Preloader.LockScreen();
+UM_Preloader.LockScreen();
 ```
 When you are ready to unlock the screen for a user, just use the method:
 ```csharp
-    using SA.CrossPlatform.UI;
-    ...
+using SA.CrossPlatform.UI;
+...
 
-    UM_Preloader.UnlockScreen();
+UM_Preloader.UnlockScreen();
 ```
 Here is an example that will lock an app screen for 2 seconds:
 ```csharp
-    using SA.CrossPlatform.UI;
-    ...
+using SA.CrossPlatform.UI;
+...
 
-    UM_Preloader.LockScreen();
+UM_Preloader.LockScreen();
 
-    SA_Coroutine.WaitForSeconds(2f, () => {
-        UM_Preloader.UnlockScreen();
-    });
+SA_Coroutine.WaitForSeconds(2f, () => {
+    UM_Preloader.UnlockScreen();
+});
 ```
 Here is how preloader will look like on different platforms:
 
