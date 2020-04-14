@@ -69,7 +69,7 @@
 * [Enabling the Ads Service](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Enabling-the-Ads-Service)
 * [Banner Ads](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Banner-Ads)
 * [Non-rewarded Ads](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Non-rewarded-Ads)
-* [Rewarded Ads](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Non-rewarded-Ads)
+* [Rewarded Ads](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Rewarded-Ads)
 * [Unity Ads](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Unity-Ads)
 * [Google AdMob](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Google-AdMob)
 * [Chartboost](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Chartboost)
