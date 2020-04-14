@@ -1,6 +1,6 @@
-You may save any Texture2D to the gallery. The only limitation, that texture has to be [readable](https://unionassets.com/redirect?url=https%3A%2F%2Fdocs.unity3d.com%2FScriptReference%2FTextureImporter-isReadable.html).
+You may save any Texture2D to the gallery. The only limitation, that texture has to be [readable](https://docs.unity3d.com/ScriptReference/TextureImporter-isReadable.html).
 
-See the example below, of how to save [Texture2D](/redirect?url=https%3A%2F%2Fdocs.unity3d.com%2FScriptReference%2FTexture2D.html) instance to the device gallery.
+See the example below, of how to save [Texture2D](https://docs.unity3d.com/ScriptReference/Texture2D.html) instance to the device gallery.
 ```csharp
     using SA.CrossPlatform.App;
     ...
