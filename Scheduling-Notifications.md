@@ -4,22 +4,22 @@ Local notifications give you a way to alert the user at times when your app migh
 
 Make sure you request Authorization before scheduling a notification.
 ```csharp
-    using UnityEngine;
-    using SA.CrossPlatform.Notifications;
-    ...
+using UnityEngine;
+using SA.CrossPlatform.Notifications;
+...
 
-    var client = UM_NotificationCenter.Client;
-    client.RequestAuthorization((result) =>
+var client = UM_NotificationCenter.Client;
+client.RequestAuthorization((result) =>
+{
+    if (result.IsSucceeded)
     {
-        if (result.IsSucceeded)
-        {
-            Debug.Log("Authorization granted");
-        }
-        else
-        {
-            Debug.Log("User declined: " + result.Error.FullMessage);
-        }
-    });
+        Debug.Log("Authorization granted");
+    }
+    else
+    {
+        Debug.Log("User declined: " + result.Error.FullMessage);
+    }
+});
 ```
 ### Configuring a Local Notification
 
@@ -32,30 +32,30 @@ The steps for configuring a local notification are as follows:
 
 See the code example below:
 ```csharp
-    using SA.CrossPlatform.Notifications;
-    ...
+using SA.CrossPlatform.Notifications;
+...
 
-    var client = UM_NotificationCenter.Client;
-    var content = new UM_Notification();
+var client = UM_NotificationCenter.Client;
+var content = new UM_Notification();
 
-    content.SetTitle("Title");
-    content.SetBody("Body message");
-    content.SetSmallIconName("myIcon.png");
-    content.SetSoundName("mySound.wav");
+content.SetTitle("Title");
+content.SetBody("Body message");
+content.SetSmallIconName("myIcon.png");
+content.SetSoundName("mySound.wav");
 
-    //Get unique request id, if notification will be posted with the same request id old one will be replaced with the new one
-    int requestId = 1; 
-    //2 seconds
-    var trigger = new UM_TimeIntervalNotificationTrigger(2);
-    var request = new UM_NotificationRequest(requestId, content, trigger);
-    client.AddNotificationRequest(request, (result) => {
-        if(result.IsSucceeded) {
-            //Notification was successfully scheduled
-        } else {
-            //There was an issue with scheduling
-            Debug.Log(result.Error.FullMessage);
-        }
-    });
+//Get unique request id, if notification will be posted with the same request id old one will be replaced with the new one
+int requestId = 1; 
+//2 seconds
+var trigger = new UM_TimeIntervalNotificationTrigger(2);
+var request = new UM_NotificationRequest(requestId, content, trigger);
+client.AddNotificationRequest(request, (result) => {
+    if(result.IsSucceeded) {
+        //Notification was successfully scheduled
+    } else {
+        //There was an issue with scheduling
+        Debug.Log(result.Error.FullMessage);
+    }
+});
 ```
 ## Customize
 
