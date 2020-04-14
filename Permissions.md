@@ -1,8 +1,8 @@
-Unlike the Android, where permissions can be queried from a single access point using the [Runtime Permissions SDK](https://unionassets.com/android-native-pro/runtime-permissions-687). On iOS, permissions are bound to each module, and modules can have different permissions API, and provide a different scope of information. You can get more information about with iOS Native [Permissions guide](https://unionassets.com/ios-native-pro/permissions-822).
+Unlike the Android, where permissions can be queried from a single access point using the [Runtime Permissions SDK](https://github.com/StansAssets/com.stansassets.android-native/wiki/Runtime-Permissions). On iOS, permissions are bound to each module, and modules can have different permissions API, and provide a different scope of information. You can get more information about with iOS Native [Permissions guide](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Permissions).
 
 To simplify cross-platform permissions management, and also provide an ability to test the flow inside an Editor, Ultimate Mobile plugin contains the Unified Permissions API.
 
-Use **UM_Permissions** as the main entry point for the Permissions Services APIs. The **UM_Permissions** contains **UM_IPermission** clients for:
+Use [**UM_Permissions**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.App.UM_Permissions.html) as the main entry point for the Permissions Services APIs. The **UM_Permissions** contains [**UM_IPermission**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.App.UM_IPermission.html) clients for:
 
 *   Contacts
 *   Notifications
@@ -30,7 +30,7 @@ The **UM_IPermission** client interface is pretty simple to use, see the declara
 ```
 And of course, there is an example of how you can request **Camera** permission**.** The code would look the same for any other permission client.
 
-**Note:** Plese make sure you enable iOS module correspondent to permissions API you going to use. See the description inside the **UM_Permissions** or check modules & permissions dependency with the iOS Native [Permissions guide](https://unionassets.com/ios-native-pro/permissions-822).
+**Note:** Plese make sure you enable iOS module correspondent to permissions API you going to use. See the description inside the [**UM_Permissions**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.App.UM_Permissions.html) or check modules & permissions dependency with the iOS Native [Permissions guide](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Permissions).
 ```csharp
     using SA.CrossPlatform.App;
     ...
