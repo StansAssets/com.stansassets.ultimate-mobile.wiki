@@ -1,6 +1,6 @@
 A free and unlimited analytics solution. Analytics integrates across Firebase features and provides you with unlimited reporting for up to 500 distinct events that you can define using the Firebase SDK. Analytics reports help you understand clearly how your users behave, which enables you to make informed decisions regarding app marketing and performance optimizations.
 
-**Note:** Plugin also provides an ability to use Firebase Analytics [directly](https://unionassets.com/ultimate-mobile-pro/analytics-815).
+**Note:** Plugin also provides an ability to use Firebase Analytics [directly](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Analytics-(Firebase)).
 
 ### Installation
 
@@ -22,4 +22,4 @@ Those setting can also be provided via the code if you prefer, see the snippet b
     UM_Settings.Instance.Analytics.FirebaseClient.MinimumSessionDuration = 10;
     UM_Settings.Instance.Analytics.FirebaseClient.SessionTimeoutDuration = 30;
 ```
-You may also need to do additional configuration for Firebase analytic in your project. Check out the [Official Firebase Documentation](/redirect?url=https%3A%2F%2Ffirebase.google.com%2Fdocs%2Fanalytics%2Funity%2Fstart) for details.
+You may also need to do additional configuration for Firebase analytic in your project. Check out the [Official Firebase Documentation](https://firebase.google.com/docs/analytics/unity/start) for details.
