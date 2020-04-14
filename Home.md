@@ -5,8 +5,14 @@ What the Ultimate Mobile is?
 
 This is a bundle that contains [Stan's Assets](https://stansassets.com/) best mobile native plugins inside wrapped with powerful unified API. The goal for the product is to cover all your native feature needs for Mobile development with Unity.
 
+Despite the cross-platfrom API, you can also use all the features of the included plugins:
+* [IOS Native Pro](https://github.com/StansAssets/com.stansassets.ios-native/wiki)
+* [Android Native Pro](https://github.com/StansAssets/com.stansassets.android-native/wiki)
+
 If you would miss something, never hesitate to get in touch with us. We are always happy to accept reasonable feature requests.  
-Supported platforms and the number of features will continuously grow. At the same time, we value stability over the number of features. 
+Supported platforms, services, and the number of features will continuously grow. At the same time, we value stability over the number of features. 
+
+[Get from The Asset Store](https://assetstore.unity.com/packages/tools/integration/ultimate-mobile-pro-130345) | [Scripting Reference](https://api.stansassets.com/ultimate-mobile/) | [Forum](https://forum.unity.com/threads/released-ultimate-mobile-pro.571465/) | [Support](https://stansassets.com/)
 
 ### Ultimate Mobile Cross-Platform API Benefits
 
