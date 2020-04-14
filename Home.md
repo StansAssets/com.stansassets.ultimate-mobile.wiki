@@ -9,8 +9,7 @@ Despite the cross-platfrom API, you can also use all the features of the include
 * [IOS Native Pro](https://github.com/StansAssets/com.stansassets.ios-native/wiki)
 * [Android Native Pro](https://github.com/StansAssets/com.stansassets.android-native/wiki)
 
-If you would miss something, never hesitate to get in touch with us. We are always happy to accept reasonable feature requests.  
-Supported platforms, services, and the number of features will continuously grow. At the same time, we value stability over the number of features. 
+If you would miss something, never hesitate to get in touch with us. We are always happy to accept reasonable feature requests. Supported platforms, services, and the number of features will continuously grow.
 
 [Get from The Asset Store](https://assetstore.unity.com/packages/tools/integration/ultimate-mobile-pro-130345) | [Scripting Reference](https://api.stansassets.com/ultimate-mobile/) | [Forum](https://forum.unity.com/threads/released-ultimate-mobile-pro.571465/) | [Support](https://stansassets.com/)
 
