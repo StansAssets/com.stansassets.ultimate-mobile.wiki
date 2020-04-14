@@ -1,4 +1,4 @@
-Initialize the SDK early in the game’s run-time life cycle, preferably at launch, using the **Initialize** function. For example, if you want to use [Google Admob](https://unionassets.com/ultimate-mobile-pro/google-admob-784) platform, that is how you init the ads client.
+Initialize the SDK early in the game’s run-time life cycle, preferably at launch, using the [**Initialize**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.Advertisement.UM_iAdsClient.html#SA_CrossPlatform_Advertisement_UM_iAdsClient_Initialize_Action_SA_Result__) function. For example, if you want to use [Google Admob](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Google-AdMob) platform, that is how you init the ads client.
 ```csharp
     using SA.CrossPlatform.Advertisement;
     ...
