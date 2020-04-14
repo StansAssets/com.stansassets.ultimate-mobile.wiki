@@ -4,33 +4,33 @@ Achievements are a great way to track what a player has done in your game and to
 
 To unlock an achievement, call the [**Unlock**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.GameServices.UM_iAchievementsClient.html#SA_CrossPlatform_GameServices_UM_iAchievementsClient_Unlock_System_String_Action_SA_Result__) method and pass in the achievement ID. The following code snippet shows how your app can unlock achievements:
 ```csharp
-    using SA.CrossPlatform.GameServices;
-    ...
+using SA.CrossPlatform.GameServices;
+...
 
-    string achievementId = "YOUR_AchievementId_HERE";
-    var client = UM_GameService.AchievementsClient;
-    client.Unlock(achievementId, (result) => {
-        if(result.IsSucceeded) {
-            Debug.Log("Unlocked");
-        } else {
-            Debug.Log("Failed: " + result.Error.FullMessage);
-        }
-    });
+string achievementId = "YOUR_AchievementId_HERE";
+var client = UM_GameService.AchievementsClient;
+client.Unlock(achievementId, (result) => {
+    if(result.IsSucceeded) {
+        Debug.Log("Unlocked");
+    } else {
+        Debug.Log("Failed: " + result.Error.FullMessage);
+    }
+});
 ```
 If the achievement is of the incremental type (that is, several steps are required to unlock it), call [**Increment()**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.GameServices.UM_iAchievementsClient.html#SA_CrossPlatform_GameServices_UM_iAchievementsClient_Increment_System_String_System_Int32_Action_SA_Result__) instead. The following code snippet shows how your app can increment the player’s achievement:
 ```csharp
-    using SA.CrossPlatform.GameServices;
-    ...
+using SA.CrossPlatform.GameServices;
+...
 
-    int numSteps = 5;
-    var client = UM_GameService.AchievementsClient;
-    client.Increment(achievementId, numSteps, (result) => {
-        if (result.IsSucceeded) {
-            Debug.Log("Incremented");
-        } else {
-            Debug.Log("Failed: " + result.Error.FullMessage);
-        }
-    });
+int numSteps = 5;
+var client = UM_GameService.AchievementsClient;
+client.Increment(achievementId, numSteps, (result) => {
+    if (result.IsSucceeded) {
+        Debug.Log("Incremented");
+    } else {
+        Debug.Log("Failed: " + result.Error.FullMessage);
+    }
+});
 ```
 **Note:** All iOS achievements are considered to have 100 steps.
 
@@ -38,29 +38,29 @@ If the achievement is of the incremental type (that is, several steps are requir
 
 To show a player's achievements call the [**ShowUI**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.GameServices.UM_iAchievementsClient.html#SA_CrossPlatform_GameServices_UM_iAchievementsClient_ShowUI_Action_SA_Result__) method. The following code snippet shows how your app can display the default achievement user interface.
 ```csharp
-    UM_GameService.AchievementsClient.ShowUI();
+UM_GameService.AchievementsClient.ShowUI();
 ```
 ### Creating In-Game achievements UI
 
 If instead of using the default Google Play UI, you would like to build your own achievements in-game UI, you can load the achievements metadata. See the snippet below:
 ```csharp
-    using SA.CrossPlatform.GameServices;
-    ...
+using SA.CrossPlatform.GameServices;
+...
 
-    var client = UM_GameService.AchievementsClient;
-    client.Load((result) => {
-    	if(result.IsSucceeded) {
-    	    foreach(UM_iAchievement achievement in result.Achievements) {
-    	        AN_Logger.Log("achievement.Identifier: " + achievement.Identifier);
-    	        AN_Logger.Log("achievement.CurrentSteps: " + achievement.CurrentSteps);
-    	        AN_Logger.Log("achievement.TotalSteps: " + achievement.TotalSteps);
-    	        AN_Logger.Log("achievement.Type: " + achievement.Type);
-    	        AN_Logger.Log("achievement.State: " + achievement.State);
-    	    }
-    	} else {
-    	    Debug.Log("Failed:  " + result.Error.FullMessage);
-    	}
-    });
+var client = UM_GameService.AchievementsClient;
+client.Load((result) => {
+    if(result.IsSucceeded) {
+        foreach(UM_iAchievement achievement in result.Achievements) {
+            AN_Logger.Log("achievement.Identifier: " + achievement.Identifier);
+            AN_Logger.Log("achievement.CurrentSteps: " + achievement.CurrentSteps);
+            AN_Logger.Log("achievement.TotalSteps: " + achievement.TotalSteps);
+            AN_Logger.Log("achievement.Type: " + achievement.Type);
+            AN_Logger.Log("achievement.State: " + achievement.State);
+        }
+    } else {
+        Debug.Log("Failed:  " + result.Error.FullMessage);
+    }
+});
 ```
 **Note:** There is no way on iOS to get a server-side achievements list. On iOS Load method will only return information about achievements you already submitted progress for. The only workaround is to list all achievements you have with the Editor UI. And when Load method is called, the achievements list will merge with server-side unlocked achievements info. If you haven't added any achievements inside editor UI, **Load** function will only load achievements that already have some progress.
 
