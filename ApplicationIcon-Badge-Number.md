@@ -22,8 +22,8 @@ See the example below:
 
 On Andoird If you want more advanced control for the notification badges, consider using Android API directly:
 
-[https://unionassets.com/android-native-pro/applicationicon-badge-number-847](https://unionassets.com/android-native-pro/applicationicon-badge-number-847)
+https://github.com/StansAssets/com.stansassets.android-native/wiki/ApplicationIcon-Badge-Number
 
 On iOS you may also control application badges number directly:
 
-[https://unionassets.com/ios-native-pro/applicationicon-badge-number-609](https://unionassets.com/ios-native-pro/applicationicon-badge-number-609)
+https://github.com/StansAssets/com.stansassets.ios-native/wiki/ApplicationIcon-Badge-Number
