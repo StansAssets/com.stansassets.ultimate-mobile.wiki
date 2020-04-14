@@ -1,4 +1,4 @@
-The user info is represented by a **SA_FB_User** object. After the user has [Signed-in](https://unionassets.com/ultimate-mobile-pro/sing-in-760), you may retrieve user information using the **GetLoggedInUserInfo** method. See the code sample below:
+The user info is represented by a [**SA_FB_User**](https://api.stansassets.com/ultimate-mobile/SA.Facebook.SA_FB_User.html) object. After the user has [Signed-in](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Sing-In), you may retrieve user information using the [**GetLoggedInUserInfo**](https://api.stansassets.com/ultimate-mobile/SA.Facebook.SA_FB.html#SA_Facebook_SA_FB_GetLoggedInUserInfo_Action_SA_Facebook_SA_FB_GetUserResult__) method. See the code sample below:
 ```csharp
     using SA.Facebook;
     ...
