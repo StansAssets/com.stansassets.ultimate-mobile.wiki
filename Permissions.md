@@ -2,7 +2,7 @@ Unlike the Android, where permissions can be queried from a single access point 
 
 To simplify cross-platform permissions management, and also provide an ability to test the flow inside an Editor, Ultimate Mobile plugin contains the Unified Permissions API.
 
-Use [**UM_Permissions**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.App.UM_Permissions.html) as the main entry point for the Permissions Services APIs. The **UM_Permissions** contains [**UM_IPermission**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.App.UM_IPermission.html) clients for:
+Use [**UM_Permissions**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.App.UM_Permissions.html) as the main entry point for the Permissions Services APIs. The [**UM_Permissions**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.App.UM_Permissions.html) contains [**UM_IPermission**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.App.UM_IPermission.html) clients for:
 
 *   Contacts
 *   Notifications
