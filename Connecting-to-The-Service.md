@@ -6,20 +6,20 @@ Make sure you've list products for each platform you are going to use. That shou
 
 The products you define inside platform settings UI will be available in the runtime, even before you've connected to the payment service. Se the code sample how to print product's list. The code sample below demonstrates how to print all product's list.
 ```csharp
-    using SA.CrossPlatform.GameServices;
-    ...
+using SA.CrossPlatform.GameServices;
+...
 
-    foreach(UM_iProduct product in UM_InAppService.Client.Products) {
-        Debug.Log("product.Id: " + product.Id);
-        Debug.Log("product.Price: " + product.Price);
-        Debug.Log("product.PriceInMicros: " + product.PriceInMicros);
-        Debug.Log("product.Title: " + product.Title);
-        Debug.Log("product.Description: " + product.Description);
-        Debug.Log("product.PriceCurrencyCode: " + product.PriceCurrencyCode);
-        Debug.Log("product.Icon: " + product.Icon);
-        Debug.Log("product.Type: " + product.Type);
-        Debug.Log("product.IsActive: " + product.IsActive);
-    }
+foreach(UM_iProduct product in UM_InAppService.Client.Products) {
+Debug.Log("product.Id: " + product.Id);
+Debug.Log("product.Price: " + product.Price);
+Debug.Log("product.PriceInMicros: " + product.PriceInMicros);
+Debug.Log("product.Title: " + product.Title);
+Debug.Log("product.Description: " + product.Description);
+Debug.Log("product.PriceCurrencyCode: " + product.PriceCurrencyCode);
+Debug.Log("product.Icon: " + product.Icon);
+Debug.Log("product.Type: " + product.Type);
+Debug.Log("product.IsActive: " + product.IsActive);
+}
 ```
 There are a few properties I want to talk about a bit more.
 
@@ -30,18 +30,18 @@ There are a few properties I want to talk about a bit more.
 
 Before you can start any purchase flow, you need to connect to the Payment server. See the sample below:
 ```csharp
-     using SA.CrossPlatform.InApp;
-     ...
+using SA.CrossPlatform.InApp;
+...
 
-     UM_InAppService.Client.Connect((connectionResult) => {
-                if(connectionResult.IsSucceeded) {
-            //You are now connected to the payment service.
-            //Also all product's info are updated at this point from according to server values.
-        } else {
-            //Connection failed.
-            Debug.Log("Connection failed: " + connectionResult.Error.FullMessage);
-        }
-    });
+ UM_InAppService.Client.Connect((connectionResult) => {
+            if(connectionResult.IsSucceeded) {
+        //You are now connected to the payment service.
+        //Also all product's info are updated at this point from according to server values.
+    } else {
+        //Connection failed.
+        Debug.Log("Connection failed: " + connectionResult.Error.FullMessage);
+    }
+});
 ```
 ### Frequently asked questions
 
