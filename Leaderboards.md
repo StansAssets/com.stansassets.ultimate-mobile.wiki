@@ -1,6 +1,6 @@
 This guide shows you how to use leaderboards APIs in an Android application to create visual leaderboards, record a player's score, and compare the score against the player's score from previous game sessions.
 
-To start using the leaderboards API, your game must first obtain a **UM_iLeaderboardsClient** object. You can do this by calling the **UM_GameService.LeaderboardsClient** property.
+To start using the leaderboards API, your game must first obtain a [**UM_iLeaderboardsClient**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.GameServices.UM_iLeaderboardsClient.html) object. You can do this by calling the [**UM_GameService.LeaderboardsClient**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.GameServices.UM_GameService.html#SA_CrossPlatform_GameServices_UM_GameService_LeaderboardsClient) property.
 ```csharp
     using SA.CrossPlatform.GameServices;
     ...
@@ -9,7 +9,7 @@ To start using the leaderboards API, your game must first obtain a **UM_iLeaderb
 ```
 ## Updating the player's score
 
-When the player's score changes (for example, when the player finishes the game), your game can update their score on the leaderboard by calling **UM_iLeaderboardsClient.SubmitScore()**, and passing in the leaderboard ID and the raw score value. The following code snippet shows how your app can update the player’s score.
+When the player's score changes (for example, when the player finishes the game), your game can update their score on the leaderboard by calling [**UM_iLeaderboardsClient.SubmitScore()**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.GameServices.UM_iLeaderboardsClient.html#SA_CrossPlatform_GameServices_UM_iLeaderboardsClient_SubmitScore_System_String_System_Int64_System_Int32_Action_SA_Result__), and passing in the leaderboard ID and the raw score value. The following code snippet shows how your app can update the player’s score.
 ```csharp
     using SA.CrossPlatform.GameServices;
     ...
@@ -48,7 +48,7 @@ When the player's score changes (for example, when the player finishes the game)
 ```
 ## Displaying a leaderboard
 
-To bring up the native leaderboards UI, use the **ShowUI** method. See the code snippet below:
+To bring up the native leaderboards UI, use the [**ShowUI**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.GameServices.UM_iLeaderboardsClient.html#SA_CrossPlatform_GameServices_UM_iLeaderboardsClient_ShowUI_Action_SA_Result__) method. See the code snippet below:
 ```csharp
     using SA.CrossPlatform.GameServices;
     ...
