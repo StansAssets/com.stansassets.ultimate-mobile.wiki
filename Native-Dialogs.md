@@ -12,96 +12,96 @@ The API allows you to build most basic types of native dialogs. If you need to m
 
 A simple message to notify the user.
 ```csharp
-    using SA.CrossPlatform.UI;
-    ...
+using SA.CrossPlatform.UI;
+...
 
-    string title = "Congrats";
-    string message = "Your account has been verified";
-    var builder = new UM_NativeDialogBuilder(title, message);
-    builder.SetPositiveButton("Okay", () => {
-        Debug.Log("Okay button pressed");
-    });
+string title = "Congrats";
+string message = "Your account has been verified";
+var builder = new UM_NativeDialogBuilder(title, message);
+builder.SetPositiveButton("Okay", () => {
+    Debug.Log("Okay button pressed");
+});
 
-    var dialog = builder.Build();
-    dialog.Show();
+var dialog = builder.Build();
+dialog.Show();
 ```
 ### Dialog
 
 Ask a user about something.
 ```csharp
-    using SA.CrossPlatform.UI;
-    ...
+using SA.CrossPlatform.UI;
+...
 
-    string title = "Save";
-    string message = "Do you want to save your progress?";
-    var builder = new UM_NativeDialogBuilder(title, message);
-    builder.SetPositiveButton("Yes", () => {
-        Debug.Log("Yes button pressed");
-    });
+string title = "Save";
+string message = "Do you want to save your progress?";
+var builder = new UM_NativeDialogBuilder(title, message);
+builder.SetPositiveButton("Yes", () => {
+    Debug.Log("Yes button pressed");
+});
 
-    builder.SetNegativeButton("No", () => {
-        Debug.Log("No button pressed");
-    });
+builder.SetNegativeButton("No", () => {
+    Debug.Log("No button pressed");
+});
 
-    var dialog = builder.Build();
-    dialog.Show();
+var dialog = builder.Build();
+dialog.Show();
 ```
 ### Destructive Dialog
 
 This kind of dialog is recommended to use <span>to</span> indicate that action might change or delete data.
 ```csharp
-    using SA.CrossPlatform.UI;
-    ...
+using SA.CrossPlatform.UI;
+...
 
-    string title = "Confirmation ";
-    string message = "Do you want to delte this item?";
-    var builder = new UM_NativeDialogBuilder(title, message);
-    builder.SetPositiveButton("Cancel", () => {
-        Debug.Log("Yes button pressed");
-    });
+string title = "Confirmation ";
+string message = "Do you want to delte this item?";
+var builder = new UM_NativeDialogBuilder(title, message);
+builder.SetPositiveButton("Cancel", () => {
+    Debug.Log("Yes button pressed");
+});
 
-    builder.SetDestructiveButton("Delete", () => {
-        Debug.Log("Delete button pressed");
-    });
+builder.SetDestructiveButton("Delete", () => {
+    Debug.Log("Delete button pressed");
+});
 
-    var dialog = builder.Build();
-    dialog.Show();
+var dialog = builder.Build();
+dialog.Show();
 ```
 ### Complex Dialog
 
 The dialog with 3 options for a user to choose from.
 ```csharp
-    using SA.CrossPlatform.UI;
-    ...
+using SA.CrossPlatform.UI;
+...
 
-    string title = "Save";
-    string message = "Do you want to save your progress>";
-    var builder = new UM_NativeDialogBuilder(title, message);
-    builder.SetPositiveButton("Yes", () => {
-        Debug.Log("Yes button pressed");
-    });
+string title = "Save";
+string message = "Do you want to save your progress>";
+var builder = new UM_NativeDialogBuilder(title, message);
+builder.SetPositiveButton("Yes", () => {
+    Debug.Log("Yes button pressed");
+});
 
-    builder.SetNegativeButton("No", () => {
-        Debug.Log("Yes button pressed");
-    });
+builder.SetNegativeButton("No", () => {
+    Debug.Log("Yes button pressed");
+});
 
-    builder.SetNeutralButton("Later", () => {
-        Debug.Log("Later button pressed");
-    });
+builder.SetNeutralButton("Later", () => {
+    Debug.Log("Later button pressed");
+});
 
-    var dialog = builder.Build();
-    dialog.Show();
+var dialog = builder.Build();
+dialog.Show();
 ```
 ## Utility
 
 The plugin also provided simplified API version, using the UM_DialogsUtility class. Just to allow you to execute most common simple action with just a few lines of code.
 ```csharp
-    using SA.CrossPlatform.UI;
-    ...
+using SA.CrossPlatform.UI;
+...
 
-    string title = "Save";
-    string message = "Do you want to save your progress>";
-    UM_DialogsUtility.ShowMessage(title, message );
+string title = "Save";
+string message = "Do you want to save your progress>";
+UM_DialogsUtility.ShowMessage(title, message );
 ```
 ## Appearance
 
