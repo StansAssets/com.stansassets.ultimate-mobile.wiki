@@ -1,4 +1,4 @@
-You can allow users to sed pre-defined e-mails with device mail app using the **UM_EmailDialogBuilder.** See the example below.
+You can allow users to sed pre-defined e-mails with device mail app using the [**UM_EmailDialogBuilder.**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.Social.UM_EmailDialogBuilder.html) See the example below.
 
 For this example, we will generate a sample image using **SA_IconManager**. However, you can use any image or images you like. The only limitation, this image has to be [readable](https://unionassets.com/redirect?url=https%3A%2F%2Fdocs.unity3d.com%2FScriptReference%2FTextureImporter-isReadable.html).
 ```csharp
