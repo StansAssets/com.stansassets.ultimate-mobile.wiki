@@ -2,7 +2,7 @@ Local notifications are a way to inform users when new data becomes available fo
 
 ### Enable Local Notifications API
 
-When you are ready to add local notifications to your application, activate the Local Notifications support, under the [Plugin Editor U](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Plugin-Editor-UI)I.
+When you are ready to add local notifications to your application, activate the Local Notifications support, under the [Plugin Editor UI](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Plugin-Editor-UI).
 
 ![Local Notifications](https://user-images.githubusercontent.com/63166821/79124627-67a27f80-7da5-11ea-9da6-75ce21c41934.jpg)
 
