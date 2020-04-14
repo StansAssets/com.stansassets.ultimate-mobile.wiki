@@ -62,8 +62,8 @@ Use this action to get a current player score from the leaderboard, and save the
 **Fileds:**
 
 *   <u>Leaderboard Id</u> [**string**] - leaderboard id.
-*   Span [**UM_LeaderboardTimeSpan**] - score time span.
-*   Collection [**UM_LeaderboardCollection**] - score collection.
+*   Span [[**UM_LeaderboardTimeSpan**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.GameServices.UM_LeaderboardTimeSpan.html)] - score time span.
+*   Collection [[**UM_LeaderboardCollection**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.GameServices.UM_LeaderboardCollection.html)] - score collection.
 *   <u>Score</u> [**Int32**] - save the score into the variable.
 *   <u>Rank</u> [**Int32**] - save the rank into the variable.
 
