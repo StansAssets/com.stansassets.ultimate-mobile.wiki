@@ -2,9 +2,9 @@ The API is build based on iOS [ISN_UIAlertController](https://api.stansassets.co
 
 The approach is pretty simple.
 
-*   Create **UM_NativeDialogBuilder** object and set up all required fields,
-*   Generate new **UM_iUIDialog** object, that will represent a native dialog
-*   Use UM_iUIDialog to **Show** / **Hide** the dialog when you need it
+*   Create [**UM_NativeDialogBuilder**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.UI.UM_NativeDialogBuilder.html) object and set up all required fields,
+*   Generate new [**UM_iUIDialog**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.UI.UM_iUIDialog.html) object, that will represent a native dialog
+*   Use [UM_iUIDialog](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.UI.UM_iUIDialog.html) to **Show** / **Hide** the dialog when you need it
 
 The API allows you to build most basic types of native dialogs. If you need to make more complex dialog, you can always use iOS & Android plugin API directly. Let's go through the code samples of the most popular dialog cases:
 
