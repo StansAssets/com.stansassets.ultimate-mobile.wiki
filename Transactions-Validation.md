@@ -32,54 +32,54 @@ But here are basic flows that you need to implement for any platform.
 
 The small code sample that'll give you more understanding of how to combine cross-platform (Ultimate Mobile API) & non-cross-platform APIs of IOS and Android Native plugins.
 ```csharp
-    using SA.iOS.StoreKit;
-    using SA.CrossPlatform.InApp;
-    using SA.Android.Vending.Billing;
-    ...
+using SA.iOS.StoreKit;
+using SA.CrossPlatform.InApp;
+using SA.Android.Vending.Billing;
+...
 
-    public void OnTransactionUpdated(UM_iTransaction transaction) {
+public void OnTransactionUpdated(UM_iTransaction transaction) {
 
-        //Transactions have been updated.
-        //Let's act accordinaly
-        switch (transaction.State) {
-            case UM_TransactionState.Purchased:
-            case UM_TransactionState.Restored:
+    //Transactions have been updated.
+    //Let's act accordinaly
+    switch (transaction.State) {
+        case UM_TransactionState.Purchased:
+        case UM_TransactionState.Restored:
 
-                //Before we will provide conetent to the user we might want 
-                //to make sure that purchase is valid, using server-side validation
+            //Before we will provide conetent to the user we might want 
+            //to make sure that purchase is valid, using server-side validation
 
-                //let's see check the curreent platfrom
-                switch(Application.platform) {
-                    case RuntimePlatform.Android:
-                        //On android all the info we need is inside the orinial android transaction
-                        //So let's get one.
-                        string productId = transaction.ProductId;
-                        AN_Inventory inventory = AN_Billing.Inventory;
-                        AN_Purchase an_purchase = inventory.GetPurchaseByProductId(productId);
+            //let's see check the curreent platfrom
+            switch(Application.platform) {
+                case RuntimePlatform.Android:
+                    //On android all the info we need is inside the orinial android transaction
+                    //So let's get one.
+                    string productId = transaction.ProductId;
+                    AN_Inventory inventory = AN_Billing.Inventory;
+                    AN_Purchase an_purchase = inventory.GetPurchaseByProductId(productId);
 
-                        //Now you have acsses to the all data from the originla goole transaction object
-                        //That you can send to yout server side and validate the purchase.
-                        Debug.Log(an_purchase.OriginalJson);
+                    //Now you have acsses to the all data from the originla goole transaction object
+                    //That you can send to yout server side and validate the purchase.
+                    Debug.Log(an_purchase.OriginalJson);
 
-                        break;
-                    case RuntimePlatform.IPhonePlayer:
-                        //For iOS we need to validate the AppStoreReceipt. 
-                        //So we need to get it using iOS Native
-                        var receipt = ISN_SKPaymentQueue.AppStoreReceipt;
+                    break;
+                case RuntimePlatform.IPhonePlayer:
+                    //For iOS we need to validate the AppStoreReceipt. 
+                    //So we need to get it using iOS Native
+                    var receipt = ISN_SKPaymentQueue.AppStoreReceipt;
 
-                        //You can now send receipt to your server side
-                        Debug.Log("Receipt loaded, byte array length: " + receipt.Data.Length);
-                        Debug.Log("Receipt As Base64 String" + receipt.AsBase64String);
+                    //You can now send receipt to your server side
+                    Debug.Log("Receipt loaded, byte array length: " + receipt.Data.Length);
+                    Debug.Log("Receipt As Base64 String" + receipt.AsBase64String);
 
-                        break;
-                    default:
-                        //We do not support other platfrom's yet, so no point to validate
-                        break;
-                }
+                    break;
+                default:
+                    //We do not support other platfrom's yet, so no point to validate
+                    break;
+            }
 
-            ...
-            //We not interested in other cases for this example
+        ...
+        //We not interested in other cases for this example
 
-        }
     }
+}
 ```
