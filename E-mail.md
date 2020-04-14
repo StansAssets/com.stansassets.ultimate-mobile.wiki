@@ -2,27 +2,27 @@ You can allow users to sed pre-defined e-mails with device mail app using the [*
 
 For this example, we will generate a sample image using **SA_IconManager**. However, you can use any image or images you like. The only limitation, this image has to be [readable](https://docs.unity3d.com/ScriptReference/TextureImporter-isReadable.html).
 ```csharp
-    using SA.Foundation.Utility;
-    using SA.CrossPlatform.Social;
-    ...
+using SA.Foundation.Utility;
+using SA.CrossPlatform.Social;
+...
 
-    var client = UM_SocialService.SharingClient;
-    var dialog = new UM_EmailDialogBuilder();
+var client = UM_SocialService.SharingClient;
+var dialog = new UM_EmailDialogBuilder();
 
-    dialog.SetSubject("Subject");
-    dialog.SetText("Hello World!");
-    dialog.SetUrl("https://stansassets.com/");
+dialog.SetSubject("Subject");
+dialog.SetText("Hello World!");
+dialog.SetUrl("https://stansassets.com/");
 
-    //Juts generating smaple red tuxture with 32x32 resolution
-    Texture2D sampleRedTexture = SA_IconManager.GetIcon(Color.red, 32, 32);
-    dialog.AddImage(sampleRedTexture);
-    dialog.AddRecipient("support@stansassets.com");
+//Juts generating smaple red tuxture with 32x32 resolution
+Texture2D sampleRedTexture = SA_IconManager.GetIcon(Color.red, 32, 32);
+dialog.AddImage(sampleRedTexture);
+dialog.AddRecipient("support@stansassets.com");
 
-    client.ShowSendMailDialog(dialog, (result) => {
-        if (result.IsSucceeded) {
-            Debug.Log("Sharing started ");
-        } else {
-            Debug.Log("Failed to share: " + result.Error.FullMessage);
-        }
-    });
+client.ShowSendMailDialog(dialog, (result) => {
+    if (result.IsSucceeded) {
+        Debug.Log("Sharing started ");
+    } else {
+        Debug.Log("Failed to share: " + result.Error.FullMessage);
+    }
+});
 ```
