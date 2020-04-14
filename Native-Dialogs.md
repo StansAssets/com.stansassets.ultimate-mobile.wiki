@@ -1,4 +1,4 @@
-The API is build based on iOS [ISN_UIAlertController](https://unionassets.com/ios-native-pro/popups-preloaders-619) and Android [AN_AlertDialog](https://unionassets.com/android-native-pro/popups-preloaders-685#dialogs). The API can also be used inside Unity Editor. When using inside Unity Editor default [EditorUtility](/redirect?url=https%3A%2F%2Fdocs.unity3d.com%2FScriptReference%2FEditorUtility.DisplayDialog.html) will be used.
+The API is build based on iOS [ISN_UIAlertController](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIAlertController.html) and Android [AN_AlertDialog](https://api.stansassets.com/android-native/SA.Android.App.AN_AlertDialog.html). The API can also be used inside Unity Editor. When using inside Unity Editor default [EditorUtility](https://docs.unity3d.com/ScriptReference/EditorUtility.DisplayDialog.html) will be used.
 
 The approach is pretty simple.
 
