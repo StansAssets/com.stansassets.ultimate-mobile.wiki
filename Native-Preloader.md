@@ -1,6 +1,6 @@
 The Native preloader feature gives you the ability to show nice looking native preloader, in case you need to lock the screen and show preloader to a user while you performing an operation in the background.
 
-When you need to lock the screen, just call the **LockScreen** method:
+When you need to lock the screen, just call the [**LockScreen**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.UI.UM_Preloader.html#SA_CrossPlatform_UI_UM_Preloader_LockScreen) method:
 ```csharp
     using SA.CrossPlatform.UI;
     ...
