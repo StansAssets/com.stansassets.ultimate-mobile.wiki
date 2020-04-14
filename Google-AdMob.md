@@ -22,9 +22,9 @@ There are a few reasons why you need to download an additional package.
 
 1.  I want an initial package to be as clean as possible
 2.  The code in add-on is based on 3-rd party SDK. Google Admob in this case.
-3.  I can't keep those scripts inside [Plugins](/redirect?url=https%3A%2F%2Fdocs.unity3d.com%2FManual%2FSpecialFolders.html) folder, so Addon has to be located outside of the [Plugins](/redirect?url=https%3A%2F%2Fdocs.unity3d.com%2FManual%2FSpecialFolders.html) folder.
+3.  I can't keep those scripts inside [Plugins](https://docs.unity3d.com/Manual/SpecialFolders.html) folder, so Addon has to be located outside of the [Plugins](https://docs.unity3d.com/Manual/SpecialFolders.html) folder.
 
-[Download an Add-on using this URL.](/redirect?url=https%3A%2F%2Fwww.dropbox.com%2Fs%2Fe3lkqyetumf7ebf%2Fum_addon.unitypackage%3Fdl%3D0)
+[Download an Add-on using this URL.](https://www.dropbox.com/s/e3lkqyetumf7ebf/um_addon.unitypackage?dl=0)
 
 Please note that you only need a **GoogleMobileAdsClient** addon.
 
@@ -61,9 +61,9 @@ In case you prefer to fill setting using scripting, you can also do this. Please
 
 ### Consent from European Users
 
-Under the Google [EU User Consent Policy](/redirect?url=https%3A%2F%2Fwww.google.com%2Fabout%2Fcompany%2Fconsentstaging.html), you must make certain disclosures to your users in the European Economic Area (EEA) and obtain their consent to use cookies or other local storage, where legally required, and to use personal data (such as AdID) to serve ads. This policy reflects the requirements of the EU ePrivacy Directive and the General Data Protection Regulation (GDPR).
+Under the Google [EU User Consent Policy](https://www.google.com/about/company/consentstaging.html), you must make certain disclosures to your users in the European Economic Area (EEA) and obtain their consent to use cookies or other local storage, where legally required, and to use personal data (such as AdID) to serve ads. This policy reflects the requirements of the EU ePrivacy Directive and the General Data Protection Regulation (GDPR).
 
-Ads served by Google can be categorized as personalized or non-personalized, both requiring consent from users in the EEA. By default, ad requests to Google serve personalized ads, with ad selection based on the user's previously collected data. Google also supports configuring ad requests to serve non-personalized ads. [Learn more about personalized and non-personalized ads](/redirect?url=https%3A%2F%2Fsupport.google.com%2Fadmob%2Fanswer%2F7676680).
+Ads served by Google can be categorized as personalized or non-personalized, both requiring consent from users in the EEA. By default, ad requests to Google serve personalized ads, with ad selection based on the user's previously collected data. Google also supports configuring ad requests to serve non-personalized ads. [Learn more about personalized and non-personalized ads](https://support.google.com/admob/answer/7676680).
 
 If a user has consented to receive only non-personalized ads, you can configure an `AdRequest` object with settings UI:
 
