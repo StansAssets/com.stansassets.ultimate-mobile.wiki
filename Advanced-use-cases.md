@@ -8,35 +8,35 @@ Once you connected to the payment service you can now have product info provided
 
 So let's say you've connected to the payment services:
 ```csharp
-    using SA.CrossPlatform.InApp;
-     ...
+using SA.CrossPlatform.InApp;
+ ...
 
-     UM_InAppService.Client.Connect((connectionResult) => {
-                if(connectionResult.IsSucceeded) {
-            //You are now connected to the payment service.
-            //Also all product's info are updated at this point from according to server values.
-        } else {
-            //Connection failed.
-            Debug.Log("Connection failed: " + connectionResult.Error.FullMessage);
-        }
-    });
+ UM_InAppService.Client.Connect((connectionResult) => {
+            if(connectionResult.IsSucceeded) {
+        //You are now connected to the payment service.
+        //Also all product's info are updated at this point from according to server values.
+    } else {
+        //Connection failed.
+        Debug.Log("Connection failed: " + connectionResult.Error.FullMessage);
+    }
+});
 ```
 You can now print product data thar comes from the server side:
 ```csharp
-    using SA.CrossPlatform.InApp;
-    ...
+using SA.CrossPlatform.InApp;
+...
 
-    foreach(UM_iProduct product in UM_InAppService.Client.Products) {
-        Debug.Log("product.Id: " + product.Id);
-        Debug.Log("product.Price: " + product.Price);
-        Debug.Log("product.PriceInMicros: " + product.PriceInMicros);
-        Debug.Log("product.Title: " + product.Title);
-        Debug.Log("product.Description: " + product.Description);
-        Debug.Log("product.PriceCurrencyCode: " + product.PriceCurrencyCode);
-        Debug.Log("product.Icon: " + product.Icon);
-        Debug.Log("product.Type: " + product.Type);
-        Debug.Log("product.IsActive: " + product.IsActive);
-    }
+foreach(UM_iProduct product in UM_InAppService.Client.Products) {
+    Debug.Log("product.Id: " + product.Id);
+    Debug.Log("product.Price: " + product.Price);
+    Debug.Log("product.PriceInMicros: " + product.PriceInMicros);
+    Debug.Log("product.Title: " + product.Title);
+    Debug.Log("product.Description: " + product.Description);
+    Debug.Log("product.PriceCurrencyCode: " + product.PriceCurrencyCode);
+    Debug.Log("product.Icon: " + product.Icon);
+    Debug.Log("product.Type: " + product.Type);
+    Debug.Log("product.IsActive: " + product.IsActive);
+}
 ```
 #### **Is Active**
 
@@ -58,70 +58,70 @@ product.IsActive - Is a very important field.
 
 But [**UM_iProduct**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.InApp.UM_iProduct.html) only provides limited information of the product, so how can you get a platfrom spesific product model? Well, see the code smaple below:
 ```csharp
-    using SA.iOS.StoreKit;
-    using SA.CrossPlatform.InApp;
-    using SA.Android.Vending.BillingClient;
-    ...
+using SA.iOS.StoreKit;
+using SA.CrossPlatform.InApp;
+using SA.Android.Vending.BillingClient;
+...
 
-    foreach(var product in UM_InAppService.Client.Products)
+foreach(var product in UM_InAppService.Client.Products)
+{
+    switch (Application.platform)
     {
-        switch (Application.platform)
-        {
-            case RuntimePlatform.Android:
-                AN_SkuDetails androidProduct = (AN_SkuDetails) product.NativeProductTemplate;
-                break;
+        case RuntimePlatform.Android:
+            AN_SkuDetails androidProduct = (AN_SkuDetails) product.NativeProductTemplate;
+            break;
 
-            case RuntimePlatform.IPhonePlayer:
-            case RuntimePlatform.tvOS:
-                ISN_SKProduct iosProduct = (ISN_SKProduct) product.NativeProductTemplate;
-                break;
-        }
+        case RuntimePlatform.IPhonePlayer:
+        case RuntimePlatform.tvOS:
+            ISN_SKProduct iosProduct = (ISN_SKProduct) product.NativeProductTemplate;
+            break;
     }
+}
 ```
 If you not nessearaly have a use case for the native product model, you may still want to print it into the log or sent it's infor somwhere. For this pripsose you don't even need to cast. See the code sample below:
 ```csharp
-    using SA.CrossPlatform.InApp;
-    ...
+using SA.CrossPlatform.InApp;
+...
 
-    foreach(var product in UM_InAppService.Client.Products)
-    {
-        Debug.Log("Native Product model: " + JsonUtility.ToJson(product.NativeProductTemplate));
-    }
+foreach(var product in UM_InAppService.Client.Products)
+{
+    Debug.Log("Native Product model: " + JsonUtility.ToJson(product.NativeProductTemplate));
+}
 ```
 #### **Get Native Transaction Info**
 
 You can do the same trick for transaction as well. Pretty similar to the product. You can also convert it to JSON string with [JsonUtility](https://docs.unity3d.com/ScriptReference/JsonUtility.ToJson.html).ToJson
 ```csharp
-    using SA.iOS.StoreKit;
-    using SA.CrossPlatform.InApp;
-    using SA.Android.Vending.BillingClient;
-    ...
+using SA.iOS.StoreKit;
+using SA.CrossPlatform.InApp;
+using SA.Android.Vending.BillingClient;
+...
 
-    public void OnTransactionUpdated(UM_iTransaction transaction) {
-    	switch (transaction.State) {
-    	    case UM_TransactionState.Restored:
-    	    case UM_TransactionState.Purchased:
-    	        ProcessCompletedTransaction(transaction);
-    	        break;
-    	    case UM_TransactionState.Deferred:
-    	    case UM_TransactionState.Failed:
-    	    	// We may not have transaction model here. 
-    	    	// If you still want to try get it make sure it's not null.
-    	        break;
-        }
+public void OnTransactionUpdated(UM_iTransaction transaction) {
+    switch (transaction.State) {
+        case UM_TransactionState.Restored:
+        case UM_TransactionState.Purchased:
+            ProcessCompletedTransaction(transaction);
+            break;
+        case UM_TransactionState.Deferred:
+        case UM_TransactionState.Failed:
+            // We may not have transaction model here. 
+            // If you still want to try get it make sure it's not null.
+            break;
     }
+}
 
-    private void ProcessCompletedTransaction(UM_iTransaction transaction)
-    {
-        switch(Application.platform) {
-            case RuntimePlatform.Android:
-                var an_purchase = (AN_Purchase) transaction.NativeTemplate;
-                break;
-            case RuntimePlatform.IPhonePlayer:
-                var iosTransaction = (ISN_iSKPaymentTransaction) transaction.NativeTemplate;
-                break;
-        }
+private void ProcessCompletedTransaction(UM_iTransaction transaction)
+{
+    switch(Application.platform) {
+        case RuntimePlatform.Android:
+            var an_purchase = (AN_Purchase) transaction.NativeTemplate;
+            break;
+        case RuntimePlatform.IPhonePlayer:
+            var iosTransaction = (ISN_iSKPaymentTransaction) transaction.NativeTemplate;
+            break;
     }
+}
 ```
 ### Platform-specific features
 
@@ -149,19 +149,19 @@ In other words, you want to get a list of the products owns by a user.
 
 This can be done using [Billing Client](https://developer.android.com/reference/com/android/billingclient/api/BillingClient) API directly. See the code sample below:
 ```csharp
-    using SA.CrossPlatform.InApp;
-    using SA.Android.Vending.BillingClient;
-    ...
+using SA.CrossPlatform.InApp;
+using SA.Android.Vending.BillingClient;
+...
 
-    var billingClient = UM_InAppService.AndroidUtilities.ActiveBillingClient;
-    var purchasesResult = billingClient.QueryPurchases(AN_BillingClient.SkuType.inapp);
-    if (purchasesResult.IsSucceeded)
+var billingClient = UM_InAppService.AndroidUtilities.ActiveBillingClient;
+var purchasesResult = billingClient.QueryPurchases(AN_BillingClient.SkuType.inapp);
+if (purchasesResult.IsSucceeded)
+{
+    foreach (var purchase in purchasesResult.Purchases)
     {
-        foreach (var purchase in purchasesResult.Purchases)
-        {
-            Debug.Log("Product with id: " + purchase.Sku + " is owned by a user.");
-        }
+        Debug.Log("Product with id: " + purchase.Sku + " is owned by a user.");
     }
+}
 ```
 This is, by the way, a valid way of accessing internal [billing client](https://developer.android.com/reference/com/android/billingclient/api/BillingClient) used by a plugin.
 
@@ -181,20 +181,20 @@ https://forums.developer.apple.com/thread/46737
 
 Normally you need to define your products using the native plugin's editor for [iOS](https://github.com/StansAssets/com.stansassets.ios-native/wiki/StoreKit-Initialization) and [Android](https://github.com/StansAssets/com.stansassets.android-native/wiki/Connecting-to-The-Service) respectively. Some developers prefer to define the product manually before connection to the service. See the example below:
 ```csharp
-    using SA.CrossPlatform.InApp;
-    ...
+using SA.CrossPlatform.InApp;
+...
 
-    var myProductTemplates = new List<UM_ProductTemplate>
-    {
-        new UM_ProductTemplate {Id = "my_products1", Type = UM_ProductType.Consumable},
-        new UM_ProductTemplate {Id = "my_products2", Type = UM_ProductType.NonConsumable},
-        new UM_ProductTemplate {Id = "my_products3", Type = UM_ProductType.Subscription}
-    };
+var myProductTemplates = new List<UM_ProductTemplate>
+{
+    new UM_ProductTemplate {Id = "my_products1", Type = UM_ProductType.Consumable},
+    new UM_ProductTemplate {Id = "my_products2", Type = UM_ProductType.NonConsumable},
+    new UM_ProductTemplate {Id = "my_products3", Type = UM_ProductType.Subscription}
+};
 
-    UM_InAppService.Client.Connect(myProductTemplates, connectionResult => 
-    {
-        //Do Something
-    });
+UM_InAppService.Client.Connect(myProductTemplates, connectionResult => 
+{
+    //Do Something
+});
 ```
 ## Conclusion
 
