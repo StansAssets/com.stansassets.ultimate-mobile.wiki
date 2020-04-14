@@ -16,10 +16,10 @@ Once you will import the analytics plugin into your project, the Unified analyti
 
 Those setting can also be provided via the code if you prefer, see the snippet below:
 ```csharp
-    using SA.CrossPlatform;
-    ...
+using SA.CrossPlatform;
+...
 
-    UM_Settings.Instance.Analytics.FirebaseClient.MinimumSessionDuration = 10;
-    UM_Settings.Instance.Analytics.FirebaseClient.SessionTimeoutDuration = 30;
+UM_Settings.Instance.Analytics.FirebaseClient.MinimumSessionDuration = 10;
+UM_Settings.Instance.Analytics.FirebaseClient.SessionTimeoutDuration = 30;
 ```
 You may also need to do additional configuration for Firebase analytic in your project. Check out the [Official Firebase Documentation](https://firebase.google.com/docs/analytics/unity/start) for details.
