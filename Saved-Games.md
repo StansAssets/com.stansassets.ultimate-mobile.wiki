@@ -2,12 +2,12 @@ Implement saved games using the cross-platform Ultimate Mobile API based on Goog
 
 Before you begin you might want to check out the configuration guides for platforms you want to have:
 
-*   [iOS](https://unionassets.com/ios-native-pro/saving-a-game-662)
-*   [Android](https://unionassets.com/android-native-pro/saved-games-682)
+*   [iOS](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Saving-A-Game)
+*   [Android](https://github.com/StansAssets/com.stansassets.android-native/wiki/Saved-Games)
 
 ### Saved Games List
 
-Use the **FetchSavedGames** method to retrieve available saved games list and display inside your application UI, allowing a player to pick a game save he needs. See the code snippet below:
+Use the [**FetchSavedGames**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.GameServices.UM_iSavedGamesClient.html#SA_CrossPlatform_GameServices_UM_iSavedGamesClient_FetchSavedGames_Action_SA_CrossPlatform_GameServices_UM_SavedGamesMetadataResult__) method to retrieve available saved games list and display inside your application UI, allowing a player to pick a game save he needs. See the code snippet below:
 ```csharp
     using SA.CrossPlatform.GameServices;
     ...
@@ -26,7 +26,7 @@ Use the **FetchSavedGames** method to retrieve available saved games list and di
 ```
 ### Load Game Data
 
-Once a user picked game save he wanted to load from the available saves list, you may download save binary data using the **LoadGameData** method.
+Once a user picked game save he wanted to load from the available saves list, you may download save binary data using the [**LoadGameData**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.GameServices.UM_iSavedGamesClient.html#SA_CrossPlatform_GameServices_UM_iSavedGamesClient_LoadGameData_SA_CrossPlatform_GameServices_UM_iSavedGameMetadata_Action_SA_CrossPlatform_GameServices_UM_SavedGameDataLoadResult__) method.
 ```csharp
     using SA.CrossPlatform.GameServices;
     ...
@@ -46,7 +46,7 @@ Once a user picked game save he wanted to load from the available saves list, yo
 ```
 ### Saving a Game
 
-You may also create a new game save using the **SaveGame** method.
+You may also create a new game save using the [**SaveGame**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.GameServices.UM_iSavedGamesClient.html#SA_CrossPlatform_GameServices_UM_iSavedGamesClient_SaveGame_System_String_System_Byte___Action_SA_Result__) method.
 ```csharp
     using SA.CrossPlatform.GameServices;
     ...
