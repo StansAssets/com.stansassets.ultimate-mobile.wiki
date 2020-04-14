@@ -51,7 +51,7 @@ product.IsActive - Is a very important field.
 **product.IsActive = true**
 
 *   Product is not recognized by the payment service.
-*   You can't use this product to start a [Purchase flow](https://unionassets.com/ultimate-mobile-pro/purchase-flow-727)
+*   You can't use this product to start a [Purchase flow](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Purchase-flow)
 *   Product info only contains information that was filled using plugin settings UI.
 
 #### **Get Native Product Info**
@@ -90,7 +90,7 @@ If you not nessearaly have a use case for the native product model, you may stil
 ```
 #### **Get Native Transaction Info**
 
-You can do the same trick for transaction as well. Pretty similar to the product. You can also convert it to JSON string with [JsonUtility](/redirect?url=https%3A%2F%2Fdocs.unity3d.com%2FScriptReference%2FJsonUtility.ToJson.html).ToJson
+You can do the same trick for transaction as well. Pretty similar to the product. You can also convert it to JSON string with [JsonUtility](https://docs.unity3d.com/ScriptReference/JsonUtility.ToJson.html).ToJson
 ```csharp
     using SA.iOS.StoreKit;
     using SA.CrossPlatform.InApp;
@@ -137,7 +137,7 @@ There are **three** main reasons why you would want that. Let's talk about each 
 
 **Example:** If the user purchased the **"remove ads"** product, you want to make sure there are no banners or any other ads appearing during gameplay.
 
-**Solution:** Save product state using [PlayerPrefs](/redirect?url=https%3A%2F%2Fdocs.unity3d.com%2FScriptReference%2FPlayerPrefs.html) (or anything else you like Cloud, Remote Database, etc.) when Transaction Updated with **Purchased** or **Restored** state. See the [Purchase Flow](https://unionassets.com/ultimate-mobile-pro/purchase-flow-727) guide for more details.
+**Solution:** Save product state using [PlayerPrefs](https://docs.unity3d.com/ScriptReference/PlayerPrefs.html) (or anything else you like Cloud, Remote Database, etc.) when Transaction Updated with **Purchased** or **Restored** state. See the [Purchase Flow](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Purchase-flowJsonUtility) guide for more details.
 
 **#2** You want purchases also to take effect on oather user deviese, and wasn't necessarily used for making a purchase. If you don't have a way to authenticate users and get saved data from your remote database, this can be a problem.
 
@@ -147,7 +147,7 @@ In other words, you want to get a list of the products owns by a user.
 
 **Android**
 
-This can be done using [Billing Client](/redirect?url=https%3A%2F%2Fdeveloper.android.com%2Freference%2Fcom%2Fandroid%2Fbillingclient%2Fapi%2FBillingClient) API directly. See the code sample below:
+This can be done using [Billing Client](https://developer.android.com/reference/com/android/billingclient/api/BillingClient) API directly. See the code sample below:
 ```csharp
     using SA.CrossPlatform.InApp;
     using SA.Android.Vending.BillingClient;
@@ -163,23 +163,23 @@ This can be done using [Billing Client](/redirect?url=https%3A%2F%2Fdeveloper.an
         }
     }
 ```
-This is, by the way, a valid way of accessing internal [billing client](/redirect?url=https%3A%2F%2Fdeveloper.android.com%2Freference%2Fcom%2Fandroid%2Fbillingclient%2Fapi%2FBillingClient) used by a plugin.
+This is, by the way, a valid way of accessing internal [billing client](https://developer.android.com/reference/com/android/billingclient/api/BillingClient) used by a plugin.
 
 **iOS**
 
-On iOS, there is a less elegant solution. For issue #2, you can have the **"Restore Purchases"** button in your store UI. And start the [Restore Completed Transactions flow](https://unionassets.com/ultimate-mobile-pro/purchase-flow-727#restore-completed-transactions).
+On iOS, there is a less elegant solution. For issue #2, you can have the **"Restore Purchases"** button in your store UI. And start the [Restore Completed Transactions flow](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Purchase-flow#restore-completed-transactions).
 
 For problem **#3**, you can get the app store receipt:
 
-[https://unionassets.com/ios-native-pro/receipt-validation-630#validating-receipts-with-the-app-store](https://unionassets.com/ios-native-pro/receipt-validation-630#validating-receipts-with-the-app-store)
+https://github.com/StansAssets/com.stansassets.ios-native/wiki/Receipt-Validation#validating-receipts-with-the-app-store
 
 And then get purchases info using Apple server API (yes you would need own dedicated server fro this)
 
-[https://forums.developer.apple.com/thread/46737](/redirect?url=https%3A%2F%2Fforums.developer.apple.com%2Fthread%2F46737)
+https://forums.developer.apple.com/thread/46737
 
 ## Define products list via C#
 
-Normally you need to define your products using the native plugin's editor for [iOS](https://unionassets.com/ios-native-pro/storekit-initialization-628) and [Android](https://unionassets.com/android-native-pro/connecting-to-the-service-674) respectively. Some developers prefer to define the product manually before connection to the service. See the example below:
+Normally you need to define your products using the native plugin's editor for [iOS](https://github.com/StansAssets/com.stansassets.ios-native/wiki/StoreKit-Initialization) and [Android](https://github.com/StansAssets/com.stansassets.android-native/wiki/Connecting-to-The-Service) respectively. Some developers prefer to define the product manually before connection to the service. See the example below:
 ```csharp
     using SA.CrossPlatform.InApp;
     ...
@@ -200,4 +200,4 @@ Normally you need to define your products using the native plugin's editor for [
 
 Even tho when you are using cross-platfrom API, you can find ourselves in a somewhat limited environment that may push you actually to implement billing logic using native platfrom API, especially if you have some specific needs. With this guide, I hope you will be able to get all the platfrom particular data and use platfrom specific features you need while still enjoy simplified cross-platform API.  
 If you have any questions or feel like something is missing, do not hesitate to get in touch.  
-[https://stansassets.com/](/redirect?url=https%3A%2F%2Fstansassets.com%2F)
+https://stansassets.com/
