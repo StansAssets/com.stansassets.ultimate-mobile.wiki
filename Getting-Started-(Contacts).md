@@ -19,5 +19,5 @@ After that, you are good to go. Check out next article to learn how can you use 
 
 You can also see Contacts API options that provided by a native platform API:
 
-*   [iOS](https://unionassets.com/ios-native-pro/manual#contacts)
-*   [Android](https://unionassets.com/android-native-pro/manual#contacts)
+*   [iOS](https://github.com/StansAssets/com.stansassets.ios-native/wiki#contacts)
+*   [Android](https://github.com/StansAssets/com.stansassets.android-native/wiki#contacts)
