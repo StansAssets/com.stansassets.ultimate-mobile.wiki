@@ -8,11 +8,11 @@ Publishes an App Event. App Events allow you to measure the effectiveness of you
 
 You can also log purchases with Facebook using the conventional method has been provided to log real-money in-app purchases, which is the most common use of event logging.
 ```csharp
-    namespace SA.Facebook
-    ...
+namespace SA.Facebook
+...
 
-    public static class SA_FB_Analytics {
-    	 public static void LogAppEvent(string logEvent, float? valueToSum = null, Dictionary<string, object> parameters = null);
-    	 public static void LogPurchase(float logPurchase, string currency = null, Dictionary<string, object> parameters = null);
-    }
+public static class SA_FB_Analytics {
+     public static void LogAppEvent(string logEvent, float? valueToSum = null, Dictionary<string, object> parameters = null);
+     public static void LogPurchase(float logPurchase, string currency = null, Dictionary<string, object> parameters = null);
+}
 ```
