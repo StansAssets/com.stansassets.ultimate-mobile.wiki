@@ -77,7 +77,7 @@ You may also specify the leaderboard you want to show the UI for:
         }
     });
 ```
-Or even set a **TimeSpan**:
+Or even set a [**TimeSpan**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.GameServices.UM_LeaderboardTimeSpan.html):
 ```csharp
     using SA.CrossPlatform.GameServices;
     ...
@@ -111,7 +111,7 @@ If instead of using the default UI provided by a game service, you may build you
         }
     });
 ```
-Apart from that, if you want to display the currently signed player score in your custom UI, you may load score using the **LoadCurrentPlayerScore** method.
+Apart from that, if you want to display the currently signed player score in your custom UI, you may load score using the [**LoadCurrentPlayerScore**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.GameServices.UM_iLeaderboardsClient.html#SA_CrossPlatform_GameServices_UM_iLeaderboardsClient_LoadCurrentPlayerScore_System_String_SA_CrossPlatform_GameServices_UM_LeaderboardTimeSpan_SA_CrossPlatform_GameServices_UM_LeaderboardCollection_Action_SA_CrossPlatform_GameServices_UM_ScoreLoadResult__) method.
 ```csharp
     using SA.CrossPlatform.GameServices;
     ...
