@@ -71,7 +71,7 @@ Observer implementation example. Please read comments inside the example.
 ```
 ## Add Payment Request
 
-When a payment request is added to the queue, the payment queue processes that request and arranges for payment from the user. When that transaction is complete or if a failure occurs, the payment queue sends the **UM_iTransaction** object that encapsulates the request to all transaction observers.
+When a payment request is added to the queue, the payment queue processes that request and arranges for payment from the user. When that transaction is complete or if a failure occurs, the payment queue sends the [**UM_iTransaction**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.InApp.UM_iTransaction.html) object that encapsulates the request to all transaction observers.
 ```csharp
     using SA.CrossPlatform.InApp;
     ...
@@ -81,9 +81,9 @@ When a payment request is added to the queue, the payment queue processes that r
 ```
 ## Finish Transaction
 
-Your application should call **FinishTransaction** method from a transaction observer that received a notification from the payment queue. Calling on a transaction removes it from the queue. Your application should call **FinishTransaction** only after it has successfully processed the transaction and unlocked the functionality purchased by the user.
+Your application should call [**FinishTransaction**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.InApp.UM_iInAppClient.html#SA_CrossPlatform_InApp_UM_iInAppClient_FinishTransaction_SA_CrossPlatform_InApp_UM_iTransaction_) method from a transaction observer that received a notification from the payment queue. Calling on a transaction removes it from the queue. Your application should call [**FinishTransaction**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.InApp.UM_iInAppClient.html#SA_CrossPlatform_InApp_UM_iInAppClient_FinishTransaction_SA_CrossPlatform_InApp_UM_iTransaction_) only after it has successfully processed the transaction and unlocked the functionality purchased by the user.
 
-In case **FinishTransaction** wasn't called you will get the same transaction update event one you connect to belling service and assign the observer.
+In case [**FinishTransaction**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.InApp.UM_iInAppClient.html#SA_CrossPlatform_InApp_UM_iInAppClient_FinishTransaction_SA_CrossPlatform_InApp_UM_iTransaction_) wasn't called you will get the same transaction update event one you connect to belling service and assign the observer.
 ```csharp
     UM_InAppService.Client.FinishTransaction(transaction);
 ```
