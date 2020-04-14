@@ -52,7 +52,7 @@
 * [Getting Started](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Getting-Started-(Local-Notifications))
 * [Scheduling Notifications](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Scheduling-Notifications)
 * [Responding to Notification](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Responding-to-Notification)
-* [ApplicationIcon Badge Number](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/ApplicationIcon-Badge-Number)
+* [App Badge Number](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/ApplicationIcon-Badge-Number)
 
 #### Media Player
 * [Getting Started](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Getting-Started-(Media-Player))
