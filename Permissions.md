@@ -11,39 +11,39 @@ Use [**UM_Permissions**](https://api.stansassets.com/ultimate-mobile/SA.CrossPla
 
 The **UM_IPermission** client interface is pretty simple to use, see the declaration below:
 ```csharp
-    namespace SA.CrossPlatform.App
+namespace SA.CrossPlatform.App
+{
+    public interface UM_IPermission
     {
-        public interface UM_IPermission
-        {
-            /// <summary>
-            /// Requests the user’s permission, if needed.
-            ///
-            /// After the user grants permission, the system remembers the choice for future use in your app, 
-            /// but the user can change this choice at any time using the Settings app.
-            /// If user denied your app access, this choice will also be remembered and attempt to call
-            /// RequestAccess again will not display any permission prompt and failed result will be fired immediately. 
-            /// </summary>
-            /// <param name="callback">Callback fired upon determining your app’s authorization to access requested permission.</param>
-            void RequestAccess(Action<AuthorizationStatus> callback);
-        }
+        /// <summary>
+        /// Requests the user’s permission, if needed.
+        ///
+        /// After the user grants permission, the system remembers the choice for future use in your app, 
+        /// but the user can change this choice at any time using the Settings app.
+        /// If user denied your app access, this choice will also be remembered and attempt to call
+        /// RequestAccess again will not display any permission prompt and failed result will be fired immediately. 
+        /// </summary>
+        /// <param name="callback">Callback fired upon determining your app’s authorization to access requested permission.</param>
+        void RequestAccess(Action<AuthorizationStatus> callback);
     }
+}
 ```
 And of course, there is an example of how you can request **Camera** permission**.** The code would look the same for any other permission client.
 
 **Note:** Plese make sure you enable iOS module correspondent to permissions API you going to use. See the description inside the [**UM_Permissions**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.App.UM_Permissions.html) or check modules & permissions dependency with the iOS Native [Permissions guide](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Permissions).
 ```csharp
-    using SA.CrossPlatform.App;
-    ...
+using SA.CrossPlatform.App;
+...
 
-    UM_Permissions.Camera.RequestAccess((status) =>
+UM_Permissions.Camera.RequestAccess((status) =>
+{
+    if (status == AuthorizationStatus.Granted)
     {
-        if (status == AuthorizationStatus.Granted)
-        {
-            Debug.Log("Camera Access Granted");
-        }
-        else
-        {
-            Debug.Log("Camera Access Denied");
-        }
-    });
+        Debug.Log("Camera Access Granted");
+    }
+    else
+    {
+        Debug.Log("Camera Access Denied");
+    }
+});
 ```
