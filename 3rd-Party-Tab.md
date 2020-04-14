@@ -6,7 +6,7 @@ Inside that tab, you may find a few different types of services, that are descri
 
 ## Extended or Simplified API
 
-This is API based on some existing official services. or plugins and the Ultimate mobile goal is to grat you simplified usage cases or add more feature that was provided by an original plugin. [Facebook](https://unionassets.com/ultimate-mobile-pro/manual#facebook) is a good example is. The Facebook already provides the [Official Unity Facebook SDK](https://developers.facebook.com/docs/unity/), but it has a lack of features, so we implemented a lot more Facebook feature you want to have.
+This is API based on some existing official services. or plugins and the Ultimate mobile goal is to grat you simplified usage cases or add more feature that was provided by an original plugin. [Facebook](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki#facebook) is a good example is. The Facebook already provides the [Official Unity Facebook SDK](https://developers.facebook.com/docs/unity/), but it has a lack of features, so we implemented a lot more Facebook feature you want to have.
 
 ## Service Bundles.
 
