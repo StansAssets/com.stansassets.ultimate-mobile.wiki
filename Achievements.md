@@ -2,7 +2,7 @@ Achievements are a great way to track what a player has done in your game and to
 
 ## Unlocking achievements
 
-To unlock an achievement, call the **Unlock** method and pass in the achievement ID. The following code snippet shows how your app can unlock achievements:
+To unlock an achievement, call the [**Unlock**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.GameServices.UM_iAchievementsClient.html#SA_CrossPlatform_GameServices_UM_iAchievementsClient_Unlock_System_String_Action_SA_Result__) method and pass in the achievement ID. The following code snippet shows how your app can unlock achievements:
 ```csharp
     using SA.CrossPlatform.GameServices;
     ...
@@ -17,7 +17,7 @@ To unlock an achievement, call the **Unlock** method and pass in the achievement
         }
     });
 ```
-If the achievement is of the incremental type (that is, several steps are required to unlock it), call **Increment()** instead. The following code snippet shows how your app can increment the player’s achievement:
+If the achievement is of the incremental type (that is, several steps are required to unlock it), call [**Increment()**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.GameServices.UM_iAchievementsClient.html#SA_CrossPlatform_GameServices_UM_iAchievementsClient_Increment_System_String_System_Int32_Action_SA_Result__) instead. The following code snippet shows how your app can increment the player’s achievement:
 ```csharp
     using SA.CrossPlatform.GameServices;
     ...
@@ -36,7 +36,7 @@ If the achievement is of the incremental type (that is, several steps are requir
 
 ## Displaying achievements
 
-To show a player's achievements call the **ShowUI** method. The following code snippet shows how your app can display the default achievement user interface.
+To show a player's achievements call the [**ShowUI**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.GameServices.UM_iAchievementsClient.html#SA_CrossPlatform_GameServices_UM_iAchievementsClient_ShowUI_Action_SA_Result__) method. The following code snippet shows how your app can display the default achievement user interface.
 ```csharp
     UM_GameService.AchievementsClient.ShowUI();
 ```
