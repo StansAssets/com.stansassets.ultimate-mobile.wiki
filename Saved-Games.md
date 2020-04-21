@@ -36,7 +36,7 @@ public void LoadGame(UM_iSavedGameMetadata game) {
     client.LoadGameData(game, (result) => {
         if (result.IsSucceeded) {
             byte[] data = result.Data;
-            Debug.Log("Data size (bytes): " + data.Data.Length);
+            Debug.Log($"Data size (bytes): {data.Data.Length}");
             var meta = result.Meta;
             Debug.Log($"Description {meta.Description}");
             Debug.Log($"PlayedTime {meta.PlayedTime}");
