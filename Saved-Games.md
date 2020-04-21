@@ -55,14 +55,14 @@ You may also create a new game save using the [**SaveGame**](https://api.stansas
 using SA.CrossPlatform.GameServices;
 ...
 
-public void SaveGame(byte[] gameData) {
+public void SaveGame(string name, byte[] data) {
     var client = UM_GameService.SavedGamesClient;
-    UM_SavedGameData data = new UM_SavedGameData(gameData);
-    client.SaveGame("MySave", data, (result) => {
-        if(result.IsSucceeded) {
-            Debug.Log("Game saved");
-        } else {
-            Debug.Log("Failed to save: " + result.Error.FullMessage);
+    client.SaveGame(name, data, result => {
+        if (result.IsSucceeded) {
+            //FetchSavedGames();
+        }
+        else {
+            UM_DialogsUtility.DisplayResultMessage(result);
         }
     });
 }
@@ -73,13 +73,15 @@ If you wish to provide an ability to delete user-created game saves, please use 
 ```csharp
 using SA.CrossPlatform.GameServices;
 ...
-
-m_Client.Delete(game, result => {
-    if (result.IsSucceeded) {
-        FetchSavedGames();
-    }
-    else {
-        UM_DialogsUtility.DisplayResultMessage(result);
-    }
-});
+private void DeleteGameSave(UM_iSavedGameMetadata game) {
+    var client = UM_GameService.SavedGamesClient;
+    client.Delete(game, result => {
+        if (result.IsSucceeded) {
+            FetchSavedGames();
+        }
+        else {
+            UM_DialogsUtility.DisplayResultMessage(result);
+        }
+    });
+}
 ```
