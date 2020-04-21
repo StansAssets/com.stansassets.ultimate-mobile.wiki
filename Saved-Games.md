@@ -35,7 +35,7 @@ public void LoadGame(UM_iSavedGameMetadata game) {
     var client = UM_GameService.SavedGamesClient;
     client.LoadGameData(game, (result) => {
         if (result.IsSucceeded) {
-            UM_SavedGameData data = result.SavedGame;
+            UM_SavedGameData data = result.Data;
             Debug.Log("Data size (bytes): " + data.Data.Length);
             //Restore your game progress here
         } else {
