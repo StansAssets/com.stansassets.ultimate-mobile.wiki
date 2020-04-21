@@ -74,14 +74,12 @@ If you wish to provide an ability to delete user-created game saves, please use 
 using SA.CrossPlatform.GameServices;
 ...
 
-public void DeleteGameSave(UM_iSavedGameMetadata game) {
-    var client = UM_GameService.SavedGamesClient;
-    client.Delete(game, (result) => {
-        if (result.IsSucceeded) {
-            Debug.Log("Game Deleted");
-        } else {
-            Debug.Log("Failed to delete: " + result.Error.FullMessage);
-        }
-    });
-}
+m_Client.Delete(game, result => {
+    if (result.IsSucceeded) {
+        FetchSavedGames();
+    }
+    else {
+        UM_DialogsUtility.DisplayResultMessage(result);
+    }
+});
 ```
