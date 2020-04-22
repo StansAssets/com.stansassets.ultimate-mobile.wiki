@@ -2,7 +2,7 @@ Let's talk about general player authentication practices with the Ultimate Mobil
 
 ### Sing In
 
-Your game should authenticate the player as early as possible after launching, ideally as soon as you can present a user interface to the player. The code sample below Show's how to authenticate the user:
+Your game should authenticate the player as early as possible after launching, ideally as soon as you can present a user interface to the player. The code sample below show's how to authenticate the user:
 ```csharp
 using SA.CrossPlatform.GameServices;
 ...
@@ -25,17 +25,16 @@ using SA.CrossPlatform.GameServices;
 
     UM_GameService.SignInClient.OnPlayerUpdated.AddListener(() => {
         PrintPlayerIfno();
-});
+    });
 
-     private void PrintPlayerIfno() {
+    private void PrintPlayerIfno() {
         var playerInfo = UM_GameService.SignInClient.PlayerInfo;
-
         Debug.Log("playerInfo.State: " + playerInfo.State);
         if(playerInfo.State == UM_PlayerState.SignedIn) {
             var player = playerInfo.Player;
-            Debug.Log("player.State: " + player.Id);
-            Debug.Log("player.State: " + player.Alias);
-            Debug.Log("player.State: " + player.DisplayName);
+            Debug.Log("player.id: " + player.Id);
+            Debug.Log("player.Alias: " + player.Alias);
+            Debug.Log("player.DisplayName: " + player.DisplayName);
         }
 }
 ```
