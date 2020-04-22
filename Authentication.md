@@ -44,25 +44,21 @@ You can also grab the player avatar as Unity [Texture2D](https://docs.unity3d.co
 ```csharp
 using SA.CrossPlatform.GameServices;
 ...
-
     var client = UM_GameService.SignInClient;
     if(client.PlayerInfo.State == UM_PlayerState.SignedIn) {
-    var player = client.PlayerInfo.Player;
-    player.GetAvatar((texure) => {
-
+        var player = client.PlayerInfo.Player;
+        player.GetAvatar((texure) => {
         //We need to make sure here that player is still singed 
         //by the time we are getting image load callback
         if(client.PlayerInfo.State == UM_PlayerState.SignedIn) {
-
             if(texure == null) {
                 //You mau want to assing some default texture here
             }
-
             //Assign image to RawImage object
             m_userAvatar.texture = texure;
         }
-        m_userAvatarLoader.gameObject.SetActive(false);
-});
+        });
+     }
 ```
 ### Check Auth State
 
