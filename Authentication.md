@@ -36,7 +36,7 @@ using SA.CrossPlatform.GameServices;
             Debug.Log("player.Alias: " + player.Alias);
             Debug.Log("player.DisplayName: " + player.DisplayName);
         }
-}
+    }
 ```
 ### Player Avatar Image
 
