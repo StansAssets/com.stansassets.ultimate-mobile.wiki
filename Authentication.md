@@ -52,7 +52,7 @@ using SA.CrossPlatform.GameServices;
         //by the time we are getting image load callback
         if(client.PlayerInfo.State == UM_PlayerState.SignedIn) {
             if(texure == null) {
-                //You mau want to assing some default texture here
+                //You may want to assing some default texture here
             }
             //Assign image to RawImage object
             m_userAvatar.texture = texure;
