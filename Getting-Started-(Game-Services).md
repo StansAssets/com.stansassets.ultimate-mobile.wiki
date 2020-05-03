@@ -6,7 +6,7 @@ Game Services offers a centralized game service that connects players to each ot
 *   Leaderboards allow your game to store and fetch player scores from Game Center.
 *   The Saved Game API is best used for single-player games or a pass-and-play game on a single device.
 
-The Ultimate mobile game service is built around **IOS Native (Game Kit)** & **Android Native (Play Service)** implementation. Becialy it provides a cross-platform interface to interact with native game services. Plus Ultimate Mobile provides you an ability to test your implementation directly in the editor. Please note that only similar features are combined with the cross-platform interface. If you want to use a specific native service feature, you may use native plugin directly, or combine usage of Ultimate Mobile and native plugin.
+The Ultimate mobile game service is built around **IOS Native (Game Kit)** & **Android Native (Play Service)** implementation. Basically it provides a cross-platform interface to interact with native game services. Plus Ultimate Mobile provides you an ability to test your implementation directly in the editor. Please note that only similar features are combined with the cross-platform interface. If you want to use a specific native service feature, you may use native plugin directly, or combine usage of Ultimate Mobile and native plugin.
 
 For example, you want to show iOS(GameKit) Challenges page. You still can use whole user connection, achievements, leaderboards, etc flow with the Ultimate Mobile. But the second you need to [display challenges UI](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Game-Center-UI#challenges-page) on iOS, you can just use **iOS Native plugin** directly.
 
