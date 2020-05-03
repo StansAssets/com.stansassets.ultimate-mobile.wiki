@@ -38,7 +38,15 @@ client.Increment(achievementId, numSteps, (result) => {
 
 To show a player's achievements call the [**ShowUI**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.GameServices.UM_iAchievementsClient.html#SA_CrossPlatform_GameServices_UM_iAchievementsClient_ShowUI_Action_SA_Result__) method. The following code snippet shows how your app can display the default achievement user interface.
 ```csharp
-UM_GameService.AchievementsClient.ShowUI();
+var client = UM_GameService.AchievementsClient;
+client.ShowUI(result => {
+    if (result.IsSucceeded) {
+        Debug.Log("Operation completed successfully!");
+    }
+    else {
+        Debug.LogError($"Failed to show achievements UI {result.Error.FullMessage}");
+    }
+});
 ```
 ### Creating In-Game achievements UI
 
