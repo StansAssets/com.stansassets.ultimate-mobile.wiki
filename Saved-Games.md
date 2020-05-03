@@ -62,7 +62,7 @@ public void SaveGame(string name, byte[] data) {
             //FetchSavedGames();
         }
         else {
-            Debug.Log($"Failed to save game: {result.Error.FullMessage}");
+            Debug.LogError($"Failed to save game: {result.Error.FullMessage}");
         }
     });
 }
@@ -80,7 +80,7 @@ private void DeleteGameSave(UM_iSavedGameMetadata game) {
             FetchSavedGames();
         }
         else {
-            Debug.Log($"Failed to delete saved game: {result.Error.FullMessage}");
+            Debug.LogError($"Failed to delete saved game: {result.Error.FullMessage}");
         }
     });
 }
