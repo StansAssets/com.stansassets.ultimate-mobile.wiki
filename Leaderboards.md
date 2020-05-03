@@ -42,7 +42,7 @@ client.SubmitScore(leaderboardId, score, context, (result) => {
     if(result.IsSucceeded) {
         Debug.Log("Score submitted successfully");
     } else {
-        Debug.Log("Failed to submit score: " + result.Error.FullMessage);
+        Debug.LogError($"Failed to submit score: {result.Error.FullMessage}");
     }
 });
 ```
@@ -54,11 +54,12 @@ using SA.CrossPlatform.GameServices;
 ...
 
 var client = UM_GameService.LeaderboardsClient;
-client.ShowUI((result) => {
-    if(result.IsSucceeded) {
-        Debug.Log("User closed Leaderboards native view");
-    } else {
-        Debug.Log("Failed to start Leaderboards native view: " + result.Error.FullMessage);
+client.ShowUI(result => {
+    if (result.IsSucceeded) {
+       Debug.Log("Operation completed successfully!");
+    }
+    else {
+        Debug.LogError($"Failed to show leaderboards UI {result.Error.FullMessage}");
     }
 });
 ```
@@ -73,7 +74,7 @@ client.ShowUI(leaderboardId, (result) => {
     if(result.IsSucceeded) {
         Debug.Log("User closed Leaderboards native view");
     } else {
-        Debug.Log("Failed to start Leaderboards native view: " + result.Error.FullMessage);
+        Debug.LogError($"Failed to start Leaderboards native view: {result.Error.FullMessage}");
     }
 });
 ```
@@ -88,7 +89,7 @@ client.ShowUI(leaderboardId, UM_LeaderboardTimeSpan.Weekly, (result) => {
     if(result.IsSucceeded) {
         Debug.Log("User closed Leaderboards native view");
     } else {
-        Debug.Log("Failed to start Leaderboards native view: " + result.Error.FullMessage);
+        Debug.LogError($"Failed to start Leaderboards native view: {result.Error.FullMessage}");
     }
 });
 ```
@@ -103,11 +104,11 @@ var client = UM_GameService.LeaderboardsClient;
 client.LoadLeaderboardsMetadata((result) => {
     if(result.IsSucceeded) {
         foreach(var leaderboard in result.Leaderboards) {
-            Debug.Log("leaderboard.Identifier: " + leaderboard.Identifier);
-            Debug.Log("leaderboard.Title: " + leaderboard.Title);
+            Debug.Log($"leaderboard.Identifier: {leaderboard.Identifier}");
+            Debug.Log($"leaderboard.Title: {leaderboard.Title}");
         }
     } else {
-        Debug.Log("Failed to load leaderboards metadata " + result.Error.FullMessage);
+        Debug.LogError($"Failed to load leaderboards meta {result.Error.FullMessage}");
     }
 });
 ```
@@ -119,22 +120,19 @@ using SA.CrossPlatform.GameServices;
 var client = UM_GameService.LeaderboardsClient;
 //The identifier for the leaderboard.
 var leaderboardId = "YOUR_LEADERBOARD_ID_HERE";
-
 //The period of time to which a player’s best score is restricted.
 var span = UM_LeaderboardTimeSpan.AllTime;
-
 //The scope of players to be searched for scores.
 var collection = UM_LeaderboardCollection.Public;
-
 client.LoadCurrentPlayerScore(leaderboardId, span, collection, (result) => {
     if (result.IsSucceeded) {
-        UM_iScore score = result.Score;
-        Debug.Log("score.Value: " + score.Value);
-        Debug.Log("score.Rank: " + score.Rank);
-        Debug.Log("score.Context: " + score.Context);
-        Debug.Log("score.Date: " + score.Date); 
+        var score = result.Score;
+        Debug.Log($"score.Value: {score.Value}");
+        Debug.Log($"score.Rank: {score.Rank}");
+        Debug.Log($"score.Context: {score.Context}");
+        Debug.Log($"score.Date: {score.Date}"); 
     } else {
-        Debug.Log("Failed to load player score " + result.Error.FullMessage);
+       Debug.Log($"Failed to load player score {result.Error.FullMessage}");
     }
 });
 ```
