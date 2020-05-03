@@ -5,7 +5,7 @@ Before you begin you might want to check out the configuration guides for platfo
 *   [iOS](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Saving-A-Game)
 *   [Android](https://github.com/StansAssets/com.stansassets.android-native/wiki/Saved-Games)
 
-### Saved Games List
+### Fetch Saved Games List
 
 Use the [**FetchSavedGames**](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.GameServices.UM_iSavedGamesClient.html#SA_CrossPlatform_GameServices_UM_iSavedGamesClient_FetchSavedGames_Action_SA_CrossPlatform_GameServices_UM_SavedGamesMetadataResult__) method to retrieve available saved games list and display inside your application UI, allowing a player to pick a game save he needs. See the code snippet below:
 ```csharp
