@@ -13,7 +13,7 @@ client.Unlock(achievementId, (result) => {
     if(result.IsSucceeded) {
         Debug.Log("Unlocked");
     } else {
-        Debug.Log("Failed: " + result.Error.FullMessage);
+        Debug.LogError($"Failed: {result.Error.FullMessage}");
     }
 });
 ```
@@ -28,7 +28,7 @@ client.Increment(achievementId, numSteps, (result) => {
     if (result.IsSucceeded) {
         Debug.Log("Incremented");
     } else {
-        Debug.Log("Failed: " + result.Error.FullMessage);
+        Debug.LogError($"Failed: {result.Error.FullMessage}");
     }
 });
 ```
@@ -51,26 +51,27 @@ var client = UM_GameService.AchievementsClient;
 client.Load((result) => {
     if(result.IsSucceeded) {
         foreach(UM_iAchievement achievement in result.Achievements) {
-            AN_Logger.Log("achievement.Identifier: " + achievement.Identifier);
-            AN_Logger.Log("achievement.CurrentSteps: " + achievement.CurrentSteps);
-            AN_Logger.Log("achievement.TotalSteps: " + achievement.TotalSteps);
-            AN_Logger.Log("achievement.Type: " + achievement.Type);
-            AN_Logger.Log("achievement.State: " + achievement.State);
+            Debug.Log($"achievement.Identifier: {achievement.Identifier}");
+            Debug.Log($"achievement.Name: {achievement.Name}");
+            Debug.Log($"achievement.State: {achievement.State}");
+            Debug.Log($"achievement.Type: {achievement.Type}");
+            Debug.Log($"achievement.TotalSteps: {achievement.TotalSteps}");
+            Debug.Log($"achievement.CurrentSteps: {achievement.CurrentSteps}");
         }
     } else {
-        Debug.Log("Failed:  " + result.Error.FullMessage);
+        Debug.LogError($"Failed: {result.Error.FullMessage}");
     }
 });
 ```
-**Note:** There is no way on iOS to get a server-side achievements list. On iOS Load method will only return information about achievements you already submitted progress for. The only workaround is to list all achievements you have with the Editor UI. And when Load method is called, the achievements list will merge with server-side unlocked achievements info. If you haven't added any achievements inside editor UI, **Load** function will only load achievements that already have some progress.
+**Note:** There is no way on iOS to get a server-side achievements list. On iOS load method will only return information about achievements you already submitted progress for. The only workaround is to list all achievements you have with the Editor UI. And when load method is called, the achievements list will merge with server-side unlocked achievements info. If you haven't added any achievements inside editor UI, **Load** function will only load achievements that already have some progress.
 
 The UI for listing iOS achievements can be found inside the iOS Native plugin UI. With the Ultimate mobile you mat located it by the following path:
 
-1.  Sietch to IOS editor
+1.  Switch to IOS editor
 2.  Click on the Game Kit Framework
 
 ![Achievements](https://user-images.githubusercontent.com/63166821/79122407-3c696180-7da0-11ea-85bd-1c4b8668b968.jpg)
 
-3\. List your application iTunes achievements
+3. List your application iTunes achievements
 
 ![Achievements2](https://user-images.githubusercontent.com/63166821/79122409-3d9a8e80-7da0-11ea-95d8-0c714af8f38b.jpg)
