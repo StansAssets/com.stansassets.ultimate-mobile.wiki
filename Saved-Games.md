@@ -43,7 +43,7 @@ public void LoadGame(UM_iSavedGameMetadata game) {
             Debug.Log($"ProgressValue {meta.ProgressValue}");
             //Restore your game progress here
         } else {
-            Debug.LogError("Failed to load saved game data: " + result.Error.FullMessage);
+            Debug.LogError($"Failed to load saved game data: {result.Error.FullMessage}");
         }
     });
 }
@@ -62,7 +62,7 @@ public void SaveGame(string name, byte[] data) {
             //FetchSavedGames();
         }
         else {
-            UM_DialogsUtility.DisplayResultMessage(result);
+            Debug.Log($"Failed to save game: {result.Error.FullMessage}");
         }
     });
 }
@@ -80,7 +80,7 @@ private void DeleteGameSave(UM_iSavedGameMetadata game) {
             FetchSavedGames();
         }
         else {
-            UM_DialogsUtility.DisplayResultMessage(result);
+            Debug.Log($"Failed to delete saved game: {result.Error.FullMessage}");
         }
     });
 }
