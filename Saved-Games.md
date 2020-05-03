@@ -16,11 +16,11 @@ var client = UM_GameService.SavedGamesClient;
 client.FetchSavedGames((result) => {
     if(result.IsSucceeded) {
         foreach(var snapshot in result.Snapshots) {
-            Debug.Log("snapshot.Name: " + snapshot.Name);
-            Debug.Log("snapshot.DeviceName: " + snapshot.DeviceName);
+            Debug.Log($"snapshot name: {snapshot.Name}");
+            Debug.Log($"snapshot deviceName: {snapshot.DeviceName}");
         }
     } else {
-        Debug.LogError("FetchSavedGames failed: " + result.Error.FullMessage);
+        Debug.LogError($"FetchSavedGames failed: {result.Error.FullMessage}");
     }
 });
 ```
