@@ -7,6 +7,12 @@ First al all you need to set data for our picker and then create a new instance 
 var values = new List{"Test 1", "Test 2", "Test 3"};
 var picker = new UM_WheelPickerDialog(values);
 ```
+You can also define the default value if you need it.
+For example, if you want "Test 3" preselected as the default value:
+```csharp
+var picker = new UM_WheelPickerDialog(values, 2);
+```
+
 Then just call [`Show()`](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.UI.UM_WheelPickerDialog.html#SA_CrossPlatform_UI_UM_WheelPickerDialog_Show_Action_SA_CrossPlatform_UI_UM_WheelPickerResult__) to show your picker:
 ```csharp
 picker.Show(result => 
