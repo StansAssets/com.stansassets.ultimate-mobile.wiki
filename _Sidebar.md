@@ -6,6 +6,7 @@
 
 #### Foundation
 * [Application](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Application)
+* [Dark Mode](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Dark-Mode)
 * [Native Dialogs](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Native-Dialogs)
 * [Native Preloader](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Native-Preloader)
 * [Date Picker Dialog](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Date-Picker-Dialog)
