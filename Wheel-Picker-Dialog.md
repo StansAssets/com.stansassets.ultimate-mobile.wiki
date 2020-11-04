@@ -15,16 +15,28 @@ var picker = new UM_WheelPickerDialog(values, 2);
 
 Then just call [`Show()`](https://api.stansassets.com/ultimate-mobile/SA.CrossPlatform.UI.UM_WheelPickerDialog.html#SA_CrossPlatform_UI_UM_WheelPickerDialog_Show_Action_SA_CrossPlatform_UI_UM_WheelPickerResult__) to show your picker:
 ```csharp
-picker.Show(result => 
+picker.Show(result =>
 {
-    if(result.IsSucceeded)
+    if (result.HasError)
     {
-        // result.Value return picked value.
-        Debug.Log("User picked - " + result.Value);
+        UM_DialogsUtility.DisplayResultMessage(result);
     }
     else
     {
-        Debug.Log("Failed to pick value - " + result.Error.FullMessage);
+        switch (result.State)
+        {
+            case UM_WheelPickerState.InProgress:
+                Debug.Log($"User in progress, current picked value: {result.Value}");
+                break;
+            case UM_WheelPickerState.Done:
+                UM_DialogsUtility.ShowNotification($"User picked item: {result.Value}");
+                break;
+            case UM_WheelPickerState.Canceled:
+                UM_DialogsUtility.ShowNotification($"User canceled picker dialog.");
+                break;
+            default:
+                throw new ArgumentOutOfRangeException();
+        }
     }
 });
 ```
