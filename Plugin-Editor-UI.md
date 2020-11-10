@@ -8,19 +8,19 @@ Open UI using top bar menu Stan's Assets -> Cross-Platform -> Services. You will
 
 ![Plugin Editor UI](https://user-images.githubusercontent.com/63166821/79078479-590a8880-7d11-11ea-9465-65d5f2e24726.jpg)
 
-#### #1 Current Plugin UI
+#### Current Plugin UI
 
 The tab bar of the plugin will allow you to switch between plugins UI without opening plugin windows. For example, if you switch to the iOS tab, you'll see the same [IOS Native Pro](https://github.com/StansAssets/com.stansassets.ios-native/wiki/How-to-use-IOS-Native-Pro) services UI. And if you will switch to Android, the [Android Native Plugin UI](https://github.com/StansAssets/com.stansassets.android-native/wiki/How-to-use-Android-Native-Pro) will be displayed in the same window.
 
-#### #2 Supported & Active Platforms
+#### Supported & Active Platforms
 
 The Ultimate Mobile plugin does not provide services by itself, but it provides the cross-platform API for verities of different services provided by another plugin. For example, on the picture, you'll see that In-App Purchasing service is provided for **iOS** & **Android**, and **Android** platform is currently enabled, when **iOS**platform is disabled.
 
-#### #3 Available Service
+#### Available Service
 
 The name and status if the available service. The labels clickable. Click on a label to go to the service page.
 
-#### #4 Guides & Features
+#### Guides & Features
 
 Every service has an expandable caret button. Click on it, and you'll see a list of guides and feature related to the selected service. You can click on any guide name, it will redirect to the related article.
 
@@ -34,14 +34,14 @@ If you'll click on the Game Service label (see the screenshot above) you'll be r
 
 The selected service title + shot description, of why you may want to use this service API in your game.
 
-#### #2 Guides
+#### Guides
 
 List of guides and feature links related to the selected service. Click on any you are interested in, and you will be redirected to the related article.
 
-#### #3 Plugins
+#### Plugins
 
 List of plugins with status for different platforms the service is based on. You Can click on the plugin name, and you will be redirected to the plugin page where you can enable and set up selected service for the selected platform. For example, if you will click on Android (Google Play) you will be redirected to the [Android Native plugin Play Services page](https://github.com/StansAssets/com.stansassets.android-native/wiki/Getting-Started).
 
-#### #4 Additional Settings
+#### Additional Settings
 
 Additional Settings block that following after Plugins block, will contain additional settings/information for the selected service. Not all services will have an additional settings block. In most cases it's enough to just enable the platform you need, and then you good to go with the unified API.
