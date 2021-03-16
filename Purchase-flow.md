@@ -36,7 +36,7 @@ public class MyTransactionObserver : UM_iTransactionObserver
                 //Once product is successfully unlocked we can finish the transactiom
                 UM_InAppService.Client.FinishTransaction(transaction);
                 break;
-            case UM_TransactionState.Deferred:
+            case UM_TransactionState.Pending:
                 //Only fir iOS
                 //iOS 8 introduces Ask to Buy, which lets parents approve any 
                 //purchases initiated by children
