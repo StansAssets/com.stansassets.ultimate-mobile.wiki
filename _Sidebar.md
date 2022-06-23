@@ -10,6 +10,7 @@
 * [Native Dialogs](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Native-Dialogs)
 * [Native Preloader](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Native-Preloader)
 * [Date Picker Dialog](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Date-Picker-Dialog)
+* [Time Picker Dialog](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Time-Picker-Dialog)
 * [Rate Us Dialog](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Rate-Us-Dialog)
 * [Build Info](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Build-Info)
 * [Locale](https://github.com/StansAssets/com.stansassets.ultimate-mobile/wiki/Locale)
